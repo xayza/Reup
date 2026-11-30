@@ -28,23 +28,23 @@ QtObject {
             1
         );
     }
-    readonly property color window: _blend("#0E0E12", wallpaperAccent, 0.20)
-    readonly property color surface: _blend("#16161D", wallpaperAccent, 0.16)
-    readonly property color surfaceElevated: _blend("#1C1C24", wallpaperAccent, 0.16)
-    readonly property color surfaceMuted: _blend("#23232E", wallpaperAccent, 0.18)
-    readonly property color surfaceStrong: _blend("#2B2B38", wallpaperAccent, 0.20)
-    readonly property color input: _blend("#121218", wallpaperAccent, 0.14)
-    readonly property color sidebar: _blend("#13131A", wallpaperAccent, 0.18)
-    readonly property color sidebarHover: _blend("#1E1E28", wallpaperAccent, 0.18)
+    readonly property color window: _blend("#14141C", wallpaperAccent, 0.34)
+    readonly property color surface: _blend("#1B1B25", wallpaperAccent, 0.30)
+    readonly property color surfaceElevated: _blend("#21212D", wallpaperAccent, 0.30)
+    readonly property color surfaceMuted: _blend("#282836", wallpaperAccent, 0.32)
+    readonly property color surfaceStrong: _blend("#313142", wallpaperAccent, 0.34)
+    readonly property color input: _blend("#17171F", wallpaperAccent, 0.26)
+    readonly property color sidebar: _blend("#17171F", wallpaperAccent, 0.30)
+    readonly property color sidebarHover: _blend("#22222F", wallpaperAccent, 0.30)
     readonly property color sidebarSelected: _blend(surface, wallpaperAccent, 0.24)
-    readonly property color topBar: _blend("#13131A", wallpaperAccent, 0.18)
-    readonly property color windowCaptionHover: _blend("#23232E", wallpaperAccent, 0.18)
-    readonly property color windowCaptionPressed: _blend("#2B2B38", wallpaperAccent, 0.20)
+    readonly property color topBar: _blend("#17171F", wallpaperAccent, 0.30)
+    readonly property color windowCaptionHover: _blend("#282836", wallpaperAccent, 0.32)
+    readonly property color windowCaptionPressed: _blend("#313142", wallpaperAccent, 0.34)
     readonly property color windowCloseHover: "#c42b1c"
     readonly property color windowClosePressed: "#a4262c"
-    readonly property color outline: _blend("#3A3A48", wallpaperAccent, 0.30)
-    readonly property color outlineStrong: _blend("#55556A", wallpaperAccent, 0.32)
-    readonly property color divider: _blend("#262633", wallpaperAccent, 0.22)
+    readonly property color outline: _blend("#3A3A48", wallpaperAccent, 0.38)
+    readonly property color outlineStrong: _blend("#55556A", wallpaperAccent, 0.40)
+    readonly property color divider: _blend("#262633", wallpaperAccent, 0.30)
 
     readonly property color text: "#F2EFE9"
     readonly property color textMuted: "#B8B1A6"
