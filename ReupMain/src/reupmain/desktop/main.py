@@ -205,7 +205,6 @@ def main(*, smoke_test: bool = False) -> None:
         # Maximized windowed mode keeps the native title bar, taskbar and Snap Layout.
         window.showMaximized()
         app.processEvents()
-        _apply_windows_mica(window)
         native_icon_handles = _set_windows_native_window_icon(window, app_icon_path)
 
         last_non_minimized_state = window.windowState()
