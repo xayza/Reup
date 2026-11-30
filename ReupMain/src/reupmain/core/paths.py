@@ -104,6 +104,16 @@ def engine_environment() -> dict[str, str]:
         environment["REUPMAIN_ENGINE_APP_ROOT"] = str(root)
         # Engines downloaded from pre-rename releases read the legacy name.
         environment["HAIZFLOW_ENGINE_APP_ROOT"] = str(root)
+    elif not is_frozen():
+        # Source runs drive downloaded pre-rename engines. They refuse to
+        # start without their legacy override names, so mirror the current
+        # roots under those names as well.
+        environment["HAIZFLOW_SMOKE_TEST"] = "1"
+        environment["HAIZFLOW_INSTALL_ROOT"] = str(install_root())
+        environment["HAIZFLOW_HOME"] = str(app_data_dir())
+        resource_root = environment.get("REUPMAIN_RESOURCE_ROOT")
+        if resource_root:
+            environment["HAIZFLOW_RESOURCE_ROOT"] = resource_root
     return environment
 
 

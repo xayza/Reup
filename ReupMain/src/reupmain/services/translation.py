@@ -668,6 +668,7 @@ def _ensure_hymt2_worker_locked():
     environment["PYTHONIOENCODING"] = "utf-8"
     environment["HF_ENABLE_PARALLEL_LOADING"] = "false"
     environment["REUPMAIN_TRANSLATION_MODEL"] = effective_model
+    environment["HAIZFLOW_TRANSLATION_MODEL"] = effective_model
     startupinfo = None
     if os.name == "nt":
         # Hide the console window while retaining normal process semantics for
