@@ -85,6 +85,7 @@ InspectorPanel {
                     root.scheduleVideoSettingsSave()
             }
             onTargetLanguageEdited: function(value) { AppController.targetLanguage = value; root.scheduleVideoSettingsSave() }
+            onTranslationImportRequested: AppController.importSelectedTranslation()
             onTtsProviderEdited: function(value) { AppController.ttsProvider = value; root.scheduleVideoSettingsSave() }
             onTtsVoiceEdited: function(value) { AppController.ttsVoice = value; root.scheduleVideoSettingsSave() }
             onTtsVoicePreviewRequested: function(value) {

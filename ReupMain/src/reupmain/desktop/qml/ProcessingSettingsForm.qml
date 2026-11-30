@@ -54,6 +54,7 @@ GridLayout {
 
     signal speechRecognitionEdited(string value)
     signal translationModelEdited(string value)
+    signal translationImportRequested()
     signal translationSetupRequested(string provider)
     signal targetLanguageEdited(string value)
     signal ttsProviderEdited(string value)
@@ -142,6 +143,12 @@ GridLayout {
                 selectedModel: root.translationModel
                 onEdited: function(value) { root.translationModelEdited(value) }
                 onSetupRequested: function(provider) { root.translationSetupRequested(provider); }
+            }
+            StudioButton {
+                Layout.fillWidth: true
+                text: qsTr("Nhập bản dịch từ file")
+                enabled: root.editable
+                onClicked: root.translationImportRequested()
             }
             TranslationReasoningControl {
                 Layout.fillWidth: true
