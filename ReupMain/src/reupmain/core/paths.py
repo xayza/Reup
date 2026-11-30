@@ -114,6 +114,15 @@ def engine_environment() -> dict[str, str]:
         resource_root = environment.get("REUPMAIN_RESOURCE_ROOT")
         if resource_root:
             environment["HAIZFLOW_RESOURCE_ROOT"] = resource_root
+    # Pre-rename engines read the legacy device-selection names and would
+    # otherwise silently fall back to CPU.
+    device = environment.get("REUPMAIN_PROCESSING_DEVICE")
+    if device:
+        environment["HAIZFLOW_PROCESSING_DEVICE"] = device
+    if "REUPMAIN_FORCE_CPU" in environment:
+        environment["HAIZFLOW_FORCE_CPU"] = environment["REUPMAIN_FORCE_CPU"]
+    else:
+        environment.pop("HAIZFLOW_FORCE_CPU", None)
     return environment
 
 

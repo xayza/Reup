@@ -175,6 +175,8 @@ def probe_runtime(device: str, timeout_seconds: int = 240) -> RuntimeProbeResult
     environment = engine_environment()
     environment["REUPMAIN_PROCESSING_DEVICE"] = requested_device
     environment.pop("REUPMAIN_FORCE_CPU", None)
+    environment["HAIZFLOW_PROCESSING_DEVICE"] = requested_device
+    environment.pop("HAIZFLOW_FORCE_CPU", None)
     environment["PYTHONIOENCODING"] = "utf-8"
     environment["PYTHONUTF8"] = "1"
     if not is_frozen():

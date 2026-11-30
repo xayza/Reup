@@ -586,6 +586,8 @@ def configure_processing_device(preference: str) -> str:
     normalized = preference if preference in _DEVICE_PREFERENCES else "cpu"
     os.environ["REUPMAIN_PROCESSING_DEVICE"] = normalized
     os.environ.pop("REUPMAIN_FORCE_CPU", None)
+    os.environ["HAIZFLOW_PROCESSING_DEVICE"] = normalized
+    os.environ.pop("HAIZFLOW_FORCE_CPU", None)
     clear_runtime_profile_cache()
     return normalized
 
