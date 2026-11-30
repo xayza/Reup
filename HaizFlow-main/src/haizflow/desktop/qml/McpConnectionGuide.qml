@@ -28,7 +28,7 @@ SettingsGroup {
         ? qsTr("Mở Antigravity App trên máy này và bắt đầu một cuộc trò chuyện với agent.")
         : qsTr("Mở cài đặt MCP trong ứng dụng agent, thêm server cục bộ tên haizflow và chọn STDIO.")
     readonly property string reconnectInstructions: client.currentIndex === 0
-        ? qsTr("Bấm Save → Restart cho server haizflow, rồi mở chat mới và gửi câu thử bên dưới. Kết nối đúng sẽ không mở thêm cửa sổ HaizFlow.")
+        ? qsTr("Bấm Save → Restart cho server haizflow, rồi mở chat mới và gửi câu thử bên dưới. Kết nối đúng sẽ không mở thêm cửa sổ ReupMain.")
         : client.currentIndex === 1
         ? qsTr("Mở lại cuộc trò chuyện và nhập /mcp để kiểm tra haizflow. Sau đó gửi câu thử bên dưới.")
         : client.currentIndex === 2
@@ -62,7 +62,7 @@ SettingsGroup {
     ZernioSetupStep {
         Layout.fillWidth: true
         stepNumber: 1
-        title: qsTr("Thêm HaizFlow vào ứng dụng agent")
+        title: qsTr("Thêm ReupMain vào ứng dụng agent")
         description: root.setupInstructions
     }
     ZernioSetupStep {
@@ -123,7 +123,7 @@ SettingsGroup {
             text: root.configurationText
             readOnly: true
             font.family: "Consolas"
-            accessibleName: qsTr("Cấu hình MCP HaizFlow")
+            accessibleName: qsTr("Cấu hình MCP ReupMain")
         }
     }
     StudioButton {
@@ -157,7 +157,7 @@ SettingsGroup {
         objectName: "mcpGuideTroubleshooting"
         Layout.fillWidth: true
         visible: root.troubleshootingExpanded
-        text: qsTr("HaizFlow tự mở thêm cửa sổ: kiểm tra Arguments, mỗi mục phải là một giá trị riêng.\n\nKhông thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.\n\nKhông kết nối được: giữ HaizFlow mở và bật MCP.\n\nLỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.\n\nThiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.")
+        text: qsTr("ReupMain tự mở thêm cửa sổ: kiểm tra Arguments, mỗi mục phải là một giá trị riêng.\n\nKhông thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.\n\nKhông kết nối được: giữ ReupMain mở và bật MCP.\n\nLỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.\n\nThiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.")
         textFormat: Text.PlainText
         wrapMode: Text.WordWrap
         color: Theme.textMuted

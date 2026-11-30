@@ -15,7 +15,7 @@ SettingsGroup {
     SettingRow {
         Layout.fillWidth: true
         label: qsTr("Kết nối với AI agent")
-        description: qsTr("Giữ HaizFlow mở khi dùng MCP. Các quyền được bật sẵn và có thể tắt bên dưới.")
+        description: qsTr("Giữ ReupMain mở khi dùng MCP. Các quyền được bật sẵn và có thể tắt bên dưới.")
         AppSwitch {
             objectName: "mcpEnabledSwitch"
             checked: root.bridge.enabled
@@ -30,7 +30,7 @@ SettingsGroup {
     }
     StudioButton {
         objectName: "mcpTestConnectionButton"
-        text: root.bridge.connectionState === "checking" ? qsTr("Đang kiểm tra…") : qsTr("Kiểm tra HaizFlow")
+        text: root.bridge.connectionState === "checking" ? qsTr("Đang kiểm tra…") : qsTr("Kiểm tra ReupMain")
         enabled: root.bridge.enabled && root.bridge.connectionState !== "checking"
         onClicked: root.bridge.testConnection()
     }
@@ -63,7 +63,7 @@ SettingsGroup {
     Text {
         Layout.fillWidth: true
         visible: root.bridge.enabled && (root.bridge.permissions["delete"] === true || root.bridge.permissions.publish === true)
-        text: qsTr("Lệnh xóa và đăng bài không hỏi lại trong HaizFlow.")
+        text: qsTr("Lệnh xóa và đăng bài không hỏi lại trong ReupMain.")
         textFormat: Text.PlainText
         wrapMode: Text.WordWrap
         color: Theme.textMuted

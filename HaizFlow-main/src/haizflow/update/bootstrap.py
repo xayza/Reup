@@ -80,4 +80,4 @@ def report_error(message: str, *, show_dialog: bool = True) -> None:
         print(message, file=sys.stderr)
     if show_dialog and os.name == "nt" and getattr(sys, "frozen", False):
         import ctypes
-        ctypes.windll.user32.MessageBoxW(None, message, "HaizFlow", 0x10)
+        ctypes.windll.user32.MessageBoxW(None, message, "ReupMain", 0x10)

@@ -143,8 +143,8 @@
     <name>AboutDialog</name>
     <message>
         <location filename="../qml/AboutDialog.qml" line="+15"/>
-        <source>HaizFlow · Phiên bản %1</source>
-        <translation>HaizFlow · Version %1</translation>
+        <source>ReupMain · Phiên bản %1</source>
+        <translation>ReupMain · Version %1</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -153,8 +153,8 @@
     </message>
     <message>
         <location line="+36"/>
-        <source>Biểu tượng HaizFlow</source>
-        <translation>HaizFlow icon</translation>
+        <source>Biểu tượng ReupMain</source>
+        <translation>ReupMain icon</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -168,8 +168,8 @@
     </message>
     <message>
         <location line="+17"/>
-        <source>Mình là Mạch Hồng Hải, nhà phát triển của HaizFlow. Nếu bạn thích ứng dụng này, đừng ngần ngại cho HaizFlow 1 sao trên Github</source>
-        <translation>I&apos;m Mạch Hồng Hải, the developer of HaizFlow. If you like the app, don&apos;t hesitate to give HaizFlow one star on GitHub.</translation>
+        <source>ReupMain là ứng dụng xử lý video trên Windows. Nếu bạn thích ứng dụng này, đừng ngần ngại cho ReupMain 1 sao trên GitHub</source>
+        <translation>ReupMain is a video-processing app for Windows. If you like the app, don&apos;t hesitate to give ReupMain one star on GitHub.</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -193,8 +193,8 @@
     </message>
     <message>
         <location line="+50"/>
-        <source>Mã QR ủng hộ HaizFlow</source>
-        <translation>HaizFlow support QR code</translation>
+        <source>Mã QR ủng hộ ReupMain</source>
+        <translation>ReupMain support QR code</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -203,13 +203,13 @@
     </message>
     <message>
         <location line="+15"/>
-        <source>Ủng hộ HaizFlow</source>
-        <translation>Support HaizFlow</translation>
+        <source>Ủng hộ ReupMain</source>
+        <translation>Support ReupMain</translation>
     </message>
     <message>
         <location line="+10"/>
-        <source>Nếu bạn muốn ủng hộ HaizFlow, đây là mã QR. Cảm ơn bạn rất nhiều! Chúc bạn một ngày tốt lành!</source>
-        <translation>If you&apos;d like to support HaizFlow, here is the QR code. Thank you very much, and have a wonderful day!</translation>
+        <source>Nếu bạn muốn ủng hộ ReupMain, đây là mã QR. Cảm ơn bạn rất nhiều! Chúc bạn một ngày tốt lành!</source>
+        <translation>If you&apos;d like to support ReupMain, here is the QR code. Thank you very much, and have a wonderful day!</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -518,8 +518,8 @@
     </message>
     <message>
         <location line="-201"/>
-        <source>Thông tin HaizFlow</source>
-        <translation>HaizFlow information</translation>
+        <source>Thông tin ReupMain</source>
+        <translation>ReupMain information</translation>
     </message>
 </context>
 <context>
@@ -547,12 +547,12 @@
         <translation>Download the update?</translation>
     </message>
     <message>
-        <source>HaizFlow sẽ đóng và mở lại để áp dụng phiên bản %1. Lưu các thay đổi đang chỉnh sửa trước khi tiếp tục.</source>
-        <translation>HaizFlow will close and reopen to apply version %1. Save any changes you are editing before continuing.</translation>
+        <source>ReupMain sẽ đóng và mở lại để áp dụng phiên bản %1. Lưu các thay đổi đang chỉnh sửa trước khi tiếp tục.</source>
+        <translation>ReupMain will close and reopen to apply version %1. Save any changes you are editing before continuing.</translation>
     </message>
     <message>
-        <source>Tải và kiểm tra phiên bản %1. HaizFlow sẽ hỏi lại trước khi khởi động lại; dự án và gói tài nguyên được giữ nguyên.</source>
-        <translation>Download and verify version %1. HaizFlow will ask again before restarting; your projects and resource packs will be kept.</translation>
+        <source>Tải và kiểm tra phiên bản %1. ReupMain sẽ hỏi lại trước khi khởi động lại; dự án và gói tài nguyên được giữ nguyên.</source>
+        <translation>Download and verify version %1. ReupMain will ask again before restarting; your projects and resource packs will be kept.</translation>
     </message>
     <message>
         <source>Tải cập nhật</source>
@@ -577,8 +577,8 @@
     </message>
     <message>
         <location line="+1"/>
-        <source>Cập nhật trực tiếp chỉ dùng trong bản HaizFlow đã cài đặt.</source>
-        <translation>Direct updates are available only in an installed HaizFlow build.</translation>
+        <source>Cập nhật trực tiếp chỉ dùng trong bản ReupMain đã cài đặt.</source>
+        <translation>Direct updates are available only in an installed ReupMain build.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -597,8 +597,8 @@
     </message>
     <message>
         <location line="+1"/>
-        <source>Bộ cài đã đóng. Nếu cập nhật thành công, hãy khởi động lại HaizFlow.</source>
-        <translation>The installer has closed. Restart HaizFlow if the update finished successfully.</translation>
+        <source>Bộ cài đã đóng. Nếu cập nhật thành công, hãy khởi động lại ReupMain.</source>
+        <translation>The installer has closed. Restart ReupMain if the update finished successfully.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -662,8 +662,8 @@
     </message>
     <message>
         <location line="+1"/>
-        <source>Đang khởi động lại HaizFlow…</source>
-        <translation>Restarting HaizFlow…</translation>
+        <source>Đang khởi động lại ReupMain…</source>
+        <translation>Restarting ReupMain…</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -672,13 +672,13 @@
     </message>
     <message>
         <location line="+1"/>
-        <source>Không thể mở phiên bản mới. HaizFlow đã khôi phục phiên bản trước.</source>
-        <translation>The new version could not start. HaizFlow restored the previous version.</translation>
+        <source>Không thể mở phiên bản mới. ReupMain đã khôi phục phiên bản trước.</source>
+        <translation>The new version could not start. ReupMain restored the previous version.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Đã cập nhật HaizFlow.</source>
-        <translation>HaizFlow has been updated.</translation>
+        <source>Đã cập nhật ReupMain.</source>
+        <translation>ReupMain has been updated.</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -1876,7 +1876,7 @@ Author and owner of ReupMain.</translation>
     <message><source>Mở trang API keys</source><translation>Open API keys page</translation></message>
     <message><source>Tạo và sao chép key</source><translation>Create and copy a key</translation></message>
     <message><source>Chọn dự án Google của bạn, tạo key mới và sao chép. Kiểm tra hạn mức sử dụng trong AI Studio.</source><translation>Select your Google project, create a new key, and copy it. Check your usage limits in AI Studio.</translation></message>
-    <message><source>Lưu key trong HaizFlow</source><translation>Save the key in HaizFlow</translation></message>
+    <message><source>Lưu key trong ReupMain</source><translation>Save the key in ReupMain</translation></message>
     <message><source>Trong Cài đặt → API Key → Gemini, đặt tên key rồi chọn Lưu và sử dụng.</source><translation>Under Settings → API Key → Gemini, name the key and choose Save and use.</translation></message>
     <message><source>Chi phí và hạn mức phụ thuộc dự án Google của bạn.</source><translation>Costs and limits depend on your Google project.</translation></message>
     <message><source>Bảng giá và hạn mức Gemini</source><translation>Gemini pricing and limits</translation></message>
@@ -1904,8 +1904,8 @@ Author and owner of ReupMain.</translation>
     </message>
     <message>
         <location line="+21"/>
-        <source>HaizFlow miễn phí, mã nguồn mở và có thể xử lý video ngay trên máy Windows.</source>
-        <translation>HaizFlow is free, open source and can process video directly on your Windows computer.</translation>
+        <source>ReupMain miễn phí, mã nguồn mở và có thể xử lý video ngay trên máy Windows.</source>
+        <translation>ReupMain is free, open source and can process video directly on your Windows computer.</translation>
     </message>
 </context>
 <context>
@@ -1937,8 +1937,8 @@ Author and owner of ReupMain.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Biểu tượng HaizFlow</source>
-        <translation>HaizFlow icon</translation>
+        <source>Biểu tượng ReupMain</source>
+        <translation>ReupMain icon</translation>
     </message>
 </context>
 <context>
@@ -3960,8 +3960,8 @@ Author and owner of ReupMain.</translation>
     </message>
     <message>
         <location line="+19"/>
-        <source>Cập nhật HaizFlow</source>
-        <translation>Update HaizFlow</translation>
+        <source>Cập nhật ReupMain</source>
+        <translation>Update ReupMain</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4789,7 +4789,7 @@ Author and owner of ReupMain.</translation>
     <message>
         <location filename="../qml/TutorialPlaceholder.qml" line="+13"/>
         <source>Hướng dẫn sử dụng</source>
-        <translation>Using HaizFlow</translation>
+        <translation>Using ReupMain</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -5007,8 +5007,8 @@ Author and owner of ReupMain.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <source>Chưa có bản dựng phù hợp. HaizFlow sẽ dựng video từ các kết quả xử lý đã lưu trước khi xuất.</source>
-        <translation>No matching render is available. HaizFlow will render from saved processing results before exporting.</translation>
+        <source>Chưa có bản dựng phù hợp. ReupMain sẽ dựng video từ các kết quả xử lý đã lưu trước khi xuất.</source>
+        <translation>No matching render is available. ReupMain will render from saved processing results before exporting.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -5686,16 +5686,16 @@ Author and owner of ReupMain.</translation>
 </context>
 <context>
     <name>SettingsMcpGroup</name>
-    <message><source>Giữ HaizFlow mở khi dùng MCP. Các quyền được bật sẵn và có thể tắt bên dưới.</source><translation>Keep HaizFlow open while using MCP. Permissions start enabled and can be turned off below.</translation></message>
-    <message><source>Lệnh xóa và đăng bài không hỏi lại trong HaizFlow.</source><translation>Deletion and publishing do not ask for another confirmation in HaizFlow.</translation></message>
+    <message><source>Giữ ReupMain mở khi dùng MCP. Các quyền được bật sẵn và có thể tắt bên dưới.</source><translation>Keep ReupMain open while using MCP. Permissions start enabled and can be turned off below.</translation></message>
+    <message><source>Lệnh xóa và đăng bài không hỏi lại trong ReupMain.</source><translation>Deletion and publishing do not ask for another confirmation in ReupMain.</translation></message>
     <message><source>Tạo dự án, chỉnh sửa, xử lý và xuất video. Tắt để chỉ cho xem.</source><translation>Create, edit, process and export videos. Turn off for view-only access.</translation></message>
     <message><source>Cho phép xóa dự án theo yêu cầu.</source><translation>Allow project deletion when requested.</translation></message>
     <message><source>Cho phép đăng video bằng tài khoản đã kết nối.</source><translation>Allow publishing with connected accounts.</translation></message>
-    <message><source>Bật cho phiên này và giữ HaizFlow mở. Tất cả quyền được bật khi bắt đầu; bạn có thể tắt riêng bên dưới.</source><translation>Enable for this session and keep HaizFlow open. All permissions start enabled; turn off individual permissions below.</translation></message>
-    <message><source>Kiểm tra HaizFlow</source><translation>Check HaizFlow</translation></message>
+    <message><source>Bật cho phiên này và giữ ReupMain mở. Tất cả quyền được bật khi bắt đầu; bạn có thể tắt riêng bên dưới.</source><translation>Enable for this session and keep ReupMain open. All permissions start enabled; turn off individual permissions below.</translation></message>
+    <message><source>Kiểm tra ReupMain</source><translation>Check ReupMain</translation></message>
     <message><source>Kết nối với AI agent</source><translation>Connect to an AI agent</translation></message>
     <message><source>Quyền của agent · %1/4</source><translation>Agent permissions · %1/4</translation></message>
-    <message><source>Xóa và đăng bài sẽ thực hiện trực tiếp theo yêu cầu, không hỏi lại trong HaizFlow.</source><translation>Deletion and publishing run directly when requested, without another confirmation in HaizFlow.</translation></message>
+    <message><source>Xóa và đăng bài sẽ thực hiện trực tiếp theo yêu cầu, không hỏi lại trong ReupMain.</source><translation>Deletion and publishing run directly when requested, without another confirmation in ReupMain.</translation></message>
     <message><source>Ẩn quyền truy cập</source><translation>Hide permissions</translation></message>
     <message><source>Kiểm tra MCP chưa thành công</source><translation>MCP test unsuccessful</translation></message>
     <message><source>Kết nối MCP chưa thành công</source><translation>MCP connection unsuccessful</translation></message>
@@ -5735,20 +5735,20 @@ Author and owner of ReupMain.</translation>
     <name>McpBridge</name>
     <message><source>Thêm MCP cục bộ haizflow cho Claude Code ở phạm vi user bằng cấu hình bên dưới.</source><translation>Add the local haizflow MCP server to Claude Code at user scope using the configuration below.</translation></message>
     <message><source>Thêm MCP cục bộ haizflow vào tệp cấu hình MCP đang dùng của %1 bằng cấu hình bên dưới.</source><translation>Add the local haizflow MCP server to the active MCP configuration of %1 using the configuration below.</translation></message>
-    <message><source>Giữ nguyên các server khác và các thiết lập quyền. Nếu đã có kết nối tới cùng HaizFlow (kể cả tên khác), cập nhật mục đó, không tạo thêm bản trùng. Giữ command đúng đường dẫn và args là mảng các đối số riêng biệt; không gộp args thành một chuỗi, không chạy command để mở giao diện HaizFlow. Sau khi lưu, hướng dẫn tôi nạp lại kết nối. Khi MCP đã kết nối, chỉ gọi haizflow_status để kiểm tra.&#10;&#10;</source><translation>Preserve other servers and permission settings. If a connection to the same HaizFlow already exists (even under a different name), update that entry instead of adding a duplicate. Keep the command path exact and args as an array of separate arguments; do not combine args into one string or run command to open the HaizFlow desktop. After saving, explain how to reload the connection. Once MCP is connected, only call haizflow_status to verify.&#10;&#10;</translation></message>
-    <message><source>Hãy kết nối HaizFlow với ứng dụng này bằng cấu hình bên dưới. Giữ nguyên các server khác; nếu đã có haizflow thì cập nhật mục đó. Sau đó chỉ gọi haizflow_status để kiểm tra kết nối.&#10;&#10;</source><translation>Connect HaizFlow to this app using the configuration below. Keep other servers; if haizflow already exists, update that entry. Then only call haizflow_status to check the connection.&#10;&#10;</translation></message>
-    <message><source>Gọi haizflow_status để kiểm tra kết nối HaizFlow.</source><translation>Call haizflow_status to check the HaizFlow connection.</translation></message>
-    <message><source>HaizFlow sẵn sàng. Gửi câu thử trong agent để hoàn tất.</source><translation>HaizFlow is ready. Send the test prompt in your agent to finish.</translation></message>
-    <message><source>Gọi haizflow_status để kiểm tra kết nối HaizFlow. Chỉ đọc trạng thái, không xử lý video.</source><translation>Call haizflow_status to check the HaizFlow connection. Read status only; do not process video.</translation></message>
+    <message><source>Giữ nguyên các server khác và các thiết lập quyền. Nếu đã có kết nối tới cùng ReupMain (kể cả tên khác), cập nhật mục đó, không tạo thêm bản trùng. Giữ command đúng đường dẫn và args là mảng các đối số riêng biệt; không gộp args thành một chuỗi, không chạy command để mở giao diện ReupMain. Sau khi lưu, hướng dẫn tôi nạp lại kết nối. Khi MCP đã kết nối, chỉ gọi haizflow_status để kiểm tra.&#10;&#10;</source><translation>Preserve other servers and permission settings. If a connection to the same ReupMain already exists (even under a different name), update that entry instead of adding a duplicate. Keep the command path exact and args as an array of separate arguments; do not combine args into one string or run command to open the ReupMain desktop. After saving, explain how to reload the connection. Once MCP is connected, only call haizflow_status to verify.&#10;&#10;</translation></message>
+    <message><source>Hãy kết nối ReupMain với ứng dụng này bằng cấu hình bên dưới. Giữ nguyên các server khác; nếu đã có haizflow thì cập nhật mục đó. Sau đó chỉ gọi haizflow_status để kiểm tra kết nối.&#10;&#10;</source><translation>Connect ReupMain to this app using the configuration below. Keep other servers; if haizflow already exists, update that entry. Then only call haizflow_status to check the connection.&#10;&#10;</translation></message>
+    <message><source>Gọi haizflow_status để kiểm tra kết nối ReupMain.</source><translation>Call haizflow_status to check the ReupMain connection.</translation></message>
+    <message><source>ReupMain sẵn sàng. Gửi câu thử trong agent để hoàn tất.</source><translation>ReupMain is ready. Send the test prompt in your agent to finish.</translation></message>
+    <message><source>Gọi haizflow_status để kiểm tra kết nối ReupMain. Chỉ đọc trạng thái, không xử lý video.</source><translation>Call haizflow_status to check the ReupMain connection. Read status only; do not process video.</translation></message>
     <message><source>Kiểm tra nội bộ thành công · %1 công cụ. Gửi câu thử trong agent để xác nhận kết nối.</source><translation>Internal check passed · %1 tools. Send the test prompt in your agent to confirm its connection.</translation></message>
-    <message><source>Đang kiểm tra giao thức MCP và kết nối tới HaizFlow…</source><translation>Checking the MCP protocol and connection to HaizFlow…</translation></message>
+    <message><source>Đang kiểm tra giao thức MCP và kết nối tới ReupMain…</source><translation>Checking the MCP protocol and connection to ReupMain…</translation></message>
     <message><source>Hãy thêm máy chủ MCP cục bộ tên haizflow vào ứng dụng agent này bằng cấu hình stdio bên dưới. Giữ nguyên các server khác; nếu đã có haizflow thì chỉ cập nhật mục đó. Không gọi API, xử lý, xóa hay đăng video trong lúc kết nối. Sau khi kết nối, gọi haizflow_status để xác minh.&#10;&#10;</source><translation>Add a local MCP server named haizflow to this agent app using the stdio configuration below. Keep other servers; if haizflow already exists, update only that entry. Do not call APIs, process, delete or publish videos while setting up the connection. Once connected, call haizflow_status to verify.&#10;&#10;</translation></message>
     <message><source>Bật MCP cục bộ trước khi kiểm tra kết nối.</source><translation>Enable Local MCP before testing the connection.</translation></message>
     <message><source>Kiểm tra MCP quá thời gian. Thử lại khi app đã phản hồi bình thường.</source><translation>The MCP check timed out. Try again once the app is responding normally.</translation></message>
-    <message><source>Chưa kiểm tra được MCP. Giữ HaizFlow mở, kiểm tra đường dẫn bản app và thử lại.</source><translation>Could not verify MCP. Keep HaizFlow open, check this installation's path and try again.</translation></message>
+    <message><source>Chưa kiểm tra được MCP. Giữ ReupMain mở, kiểm tra đường dẫn bản app và thử lại.</source><translation>Could not verify MCP. Keep ReupMain open, check this installation's path and try again.</translation></message>
     <message><source>MCP cục bộ hoạt động · %1 công cụ. Đây là kiểm tra nội bộ; hãy gọi haizflow_status trong agent để xác minh kết nối từ agent.</source><translation>Local MCP is working · %1 tools. This is an internal check; call haizflow_status in your agent to verify the agent connection.</translation></message>
     <message><source>Không thể tạo khóa MCP trong thư mục dữ liệu. Kiểm tra quyền ghi và dung lượng ổ đĩa.</source><translation>Could not create the MCP lock in the data folder. Check write permissions and free disk space.</translation></message>
-    <message><source>Không thể mở MCP. Kiểm tra cửa sổ HaizFlow khác đang dùng cùng dữ liệu.</source><translation>Could not start MCP. Check for another HaizFlow window using the same data.</translation></message>
+    <message><source>Không thể mở MCP. Kiểm tra cửa sổ ReupMain khác đang dùng cùng dữ liệu.</source><translation>Could not start MCP. Check for another ReupMain window using the same data.</translation></message>
     <message><source>Yêu cầu từ agent</source><translation>Agent request</translation></message>
     <message><source>Mở Cài đặt → MCP để xem và xác nhận yêu cầu.</source><translation>Open Settings → MCP to review and confirm the request.</translation></message>
     <message><source>Xóa dự án “%1” và toàn bộ tệp do dự án quản lý?</source><translation>Delete project “%1” and all its managed files?</translation></message>
@@ -5760,7 +5760,7 @@ Author and owner of ReupMain.</translation>
     <message><source>Mở Claude Desktop trên máy → Settings → Developer → Edit Config (một số bản ghi Local MCP servers). Không dùng trang Connectors trên web.</source><translation>Open Claude Desktop on this computer → Settings → Developer → Edit Config (some versions call it Local MCP servers). Do not use the web Connectors page.</translation></message>
     <message><source>Mở một cuộc trò chuyện trong khung agent của Antigravity IDE trên máy này.</source><translation>Open a conversation in the agent panel of Antigravity IDE on this computer.</translation></message>
     <message><source>Mở Antigravity App trên máy này và bắt đầu một cuộc trò chuyện với agent.</source><translation>Open Antigravity App on this computer and start a conversation with the agent.</translation></message>
-    <message><source>Bấm Save → Restart cho server haizflow, rồi mở chat mới và gửi câu thử bên dưới. Kết nối đúng sẽ không mở thêm cửa sổ HaizFlow.</source><translation>Click Save → Restart for haizflow, then open a new chat and send the test prompt below. A correct connection will not open another HaizFlow window.</translation></message>
+    <message><source>Bấm Save → Restart cho server haizflow, rồi mở chat mới và gửi câu thử bên dưới. Kết nối đúng sẽ không mở thêm cửa sổ ReupMain.</source><translation>Click Save → Restart for haizflow, then open a new chat and send the test prompt below. A correct connection will not open another ReupMain window.</translation></message>
     <message><source>Sau khi agent lưu xong: … ở khung agent → MCP Servers → Manage MCP Servers → làm mới. Mở chat mới và gửi câu thử bên dưới.</source><translation>After the agent saves: … in the agent panel → MCP Servers → Manage MCP Servers → refresh. Open a new chat and send the test prompt below.</translation></message>
     <message><source>Antigravity IDE: … ở khung agent → MCP Servers → Manage MCP Servers → View raw config.</source><translation>Antigravity IDE: … in the agent panel → MCP Servers → Manage MCP Servers → View raw config.</translation></message>
     <message><source>Antigravity App: Customizations → Installed → MCP Servers → Copy Config File Path; mở tệp vừa sao chép đường dẫn.</source><translation>Antigravity App: Customizations → Installed → MCP Servers → Copy Config File Path; open the file at the copied path.</translation></message>
@@ -5773,20 +5773,20 @@ Author and owner of ReupMain.</translation>
     <message><source>Tệp mới: dán toàn bộ cấu hình bên dưới. Nếu đã có mcpServers, chỉ thêm hoặc thay mục haizflow bên trong đó; giữ nguyên các mục khác và mảng args, không tạo mcpServers thứ hai.</source><translation>New file: paste the entire configuration below. If mcpServers already exists, only add or replace haizflow inside it; keep other entries and the args array intact. Do not create a second mcpServers block.</translation></message>
     <message><source>Cấu hình thủ công</source><translation>Manual configuration</translation></message>
     <message><source>Giữ nguyên các server khác. Mỗi phần tử trong args là một đối số riêng.</source><translation>Keep other servers unchanged. Each item in args is a separate argument.</translation></message>
-    <message><source>HaizFlow tự mở thêm cửa sổ: kiểm tra Arguments, mỗi mục phải là một giá trị riêng.&#10;&#10;Không thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ HaizFlow mở và bật MCP.&#10;&#10;Lỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.</source><translation>HaizFlow opens extra windows: check Arguments; each item must contain one separate value.&#10;&#10;Server missing: save, then restart the server or open a new chat.&#10;&#10;Cannot connect: keep HaizFlow open and enable MCP.&#10;&#10;Error after updating the app: copy connection details again from here.&#10;&#10;Missing permission: open Agent permissions above and enable the required access.</translation></message>
+    <message><source>ReupMain tự mở thêm cửa sổ: kiểm tra Arguments, mỗi mục phải là một giá trị riêng.&#10;&#10;Không thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ ReupMain mở và bật MCP.&#10;&#10;Lỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.</source><translation>ReupMain opens extra windows: check Arguments; each item must contain one separate value.&#10;&#10;Server missing: save, then restart the server or open a new chat.&#10;&#10;Cannot connect: keep ReupMain open and enable MCP.&#10;&#10;Error after updating the app: copy connection details again from here.&#10;&#10;Missing permission: open Agent permissions above and enable the required access.</translation></message>
     <message><source>Lưu và kết nối lại haizflow, rồi gửi câu thử.</source><translation>Save and reconnect haizflow, then send the test prompt.</translation></message>
     <message><source>Sao chép Command và Arguments vào các ô tương ứng trong ứng dụng.</source><translation>Copy Command and Arguments into the matching fields in the app.</translation></message>
     <message><source>Bấm sao chép rồi dán vào cuộc trò chuyện Claude Code.</source><translation>Click copy, then paste into your Claude Code conversation.</translation></message>
     <message><source>Dán cấu hình bên dưới. Nếu đã có server khác, chỉ thêm mục haizflow; giữ nguyên các mục còn lại.</source><translation>Paste the configuration below. If other servers exist, add only haizflow; keep the other entries.</translation></message>
     <message><source>Thu gọn</source><translation>Collapse</translation></message>
     <message><source>Xem nội dung</source><translation>View content</translation></message>
-    <message><source>Không thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ HaizFlow mở và bật MCP.&#10;&#10;Lỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.</source><translation>Server missing: save, then restart the server or open a new chat.&#10;&#10;Cannot connect: keep HaizFlow open and enable MCP.&#10;&#10;Error after updating the app: copy connection details again from here.&#10;&#10;Missing permission: open Agent permissions above and enable the required access.</translation></message>
+    <message><source>Không thấy haizflow: lưu cấu hình rồi Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ ReupMain mở và bật MCP.&#10;&#10;Lỗi sau khi cập nhật app: sao chép lại thông tin kết nối từ đây.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng.</source><translation>Server missing: save, then restart the server or open a new chat.&#10;&#10;Cannot connect: keep ReupMain open and enable MCP.&#10;&#10;Error after updating the app: copy connection details again from here.&#10;&#10;Missing permission: open Agent permissions above and enable the required access.</translation></message>
     <message><source>Antigravity App</source><translation>Antigravity App</translation></message>
     <message><source>Antigravity IDE</source><translation>Antigravity IDE</translation></message>
     <message><source>Bấm Save → Restart cho server haizflow, rồi mở chat mới. Gửi câu thử bên dưới.</source><translation>Click Save → Restart for haizflow, then open a new chat. Send the test prompt below.</translation></message>
     <message><source>Dán vào cấu hình mà agent vừa mở. Nếu đã có server khác, chỉ thêm mục haizflow trong mcpServers; giữ nguyên phần còn lại.</source><translation>Paste into the configuration opened by the agent. If other servers exist, add only haizflow inside mcpServers; keep the other entries.</translation></message>
     <message><source>Dùng Command và Arguments bên dưới. Mỗi dòng là một đối số; không nhập URL hay API key.</source><translation>Use Command and Arguments below. Each line is one argument; do not enter a URL or API key.</translation></message>
-    <message><source>Không thấy haizflow: lưu cấu hình, Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ HaizFlow mở và bật MCP; chạy agent bằng cùng tài khoản Windows.&#10;&#10;Lỗi đường dẫn sau cập nhật: sao chép lại thông tin kết nối từ đây. Không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng. Không gửi lại lệnh xử lý hoặc đăng bài khi chưa kiểm tra kết quả.</source><translation>Server missing: save the configuration, restart the server or open a new chat.&#10;&#10;Connection failed: keep HaizFlow open with MCP enabled; run the agent under the same Windows account.&#10;&#10;Path error after updating: copy connection details again from here. Do not use another computer's paths.&#10;&#10;Missing permission: open Agent permissions above and enable the required access. Check the result before repeating a processing or publishing command.</translation></message>
+    <message><source>Không thấy haizflow: lưu cấu hình, Restart server hoặc mở chat mới.&#10;&#10;Không kết nối được: giữ ReupMain mở và bật MCP; chạy agent bằng cùng tài khoản Windows.&#10;&#10;Lỗi đường dẫn sau cập nhật: sao chép lại thông tin kết nối từ đây. Không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: mở Quyền của agent ở trên và bật quyền cần dùng. Không gửi lại lệnh xử lý hoặc đăng bài khi chưa kiểm tra kết quả.</source><translation>Server missing: save the configuration, restart the server or open a new chat.&#10;&#10;Connection failed: keep ReupMain open with MCP enabled; run the agent under the same Windows account.&#10;&#10;Path error after updating: copy connection details again from here. Do not use another computer's paths.&#10;&#10;Missing permission: open Agent permissions above and enable the required access. Check the result before repeating a processing or publishing command.</translation></message>
     <message><source>Lưu cấu hình rồi chọn Restart ở menu ⋮ của haizflow trong MCP Servers. Gửi câu thử trong chat.</source><translation>Save, then choose Restart from haizflow's ⋮ menu in MCP Servers. Send the test prompt in chat.</translation></message>
     <message><source>Lưu cấu hình rồi làm mới trong MCP Servers. Nếu chưa thấy công cụ, mở lại Antigravity IDE.</source><translation>Save and refresh MCP Servers. If tools are missing, reopen Antigravity IDE.</translation></message>
     <message><source>Lưu cấu hình, thoát hẳn Claude Desktop rồi mở lại. Gửi câu thử trong chat.</source><translation>Save, fully quit Claude Desktop and reopen it. Send the test prompt in chat.</translation></message>
@@ -5800,14 +5800,14 @@ Author and owner of ReupMain.</translation>
     <message><source>Sao chép câu thử</source><translation>Copy test prompt</translation></message>
     <message><source>Sao chép và gửi cho Claude Code</source><translation>Copy and send to Claude Code</translation></message>
     <message><source>Thu gọn nội dung kết nối</source><translation>Hide connection details</translation></message>
-    <message><source>Thêm HaizFlow vào ứng dụng agent</source><translation>Add HaizFlow to your agent</translation></message>
+    <message><source>Thêm ReupMain vào ứng dụng agent</source><translation>Add ReupMain to your agent</translation></message>
     <message><source>Thêm cấu hình haizflow</source><translation>Add the haizflow configuration</translation></message>
     <message><source>Trong Antigravity App: Customizations → Installed → MCP Servers → Copy Config File Path. Mở tệp ở đường dẫn vừa sao chép.</source><translation>In Antigravity App: Customizations → Installed → MCP Servers → Copy Config File Path. Open the file at the copied path.</translation></message>
     <message><source>Trong Antigravity IDE: … ở khung agent → MCP Servers → Manage MCP Servers → View raw config.</source><translation>In Antigravity IDE: agent panel … → MCP Servers → Manage MCP Servers → View raw config.</translation></message>
     <message><source>Xem nội dung kết nối</source><translation>View connection details</translation></message>
     <message><source>Yêu cầu chỉ thêm MCP và kiểm tra trạng thái, không xử lý video. Bạn không cần tự viết cấu hình.</source><translation>The request only adds MCP and checks status; it does not process video. You do not need to write configuration.</translation></message>
     <message><source>Điền thông tin kết nối</source><translation>Enter connection details</translation></message>
-    <message><source>Không thấy server: kiểm tra đúng file cấu hình, cú pháp JSON/TOML và nạp lại agent.&#10;&#10;Không kết nối được với app: mở HaizFlow, bật MCP và chạy agent bằng cùng tài khoản Windows. Chỉ mở một HaizFlow dùng cùng thư mục dữ liệu.&#10;&#10;Lỗi command/không tìm thấy file: sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình mới ở đây; không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: bật lại quyền tương ứng trong Quyền truy cập. Agent không thể tự bật các quyền này.&#10;&#10;Xử lý, xóa và đăng bài: agent thực hiện lệnh trực tiếp theo quyền đang bật, không có bước xác nhận lại trong trang MCP. Hãy nêu rõ dự án, video và nội dung trong yêu cầu của bạn.&#10;&#10;Tác vụ đã nhận nhưng chưa xong: yêu cầu agent đọc trạng thái; không gửi lặp lệnh xử lý hoặc đăng bài khi chưa biết kết quả.</source><translation>Server missing: check the configuration file, JSON/TOML syntax and reload your agent.&#10;&#10;Cannot reach the app: open HaizFlow, enable MCP and run the agent under the same Windows account. Use only one HaizFlow window for the same data folder.&#10;&#10;Command/file not found: after updating or moving the app, copy its current configuration here; do not use paths from another computer.&#10;&#10;Missing permission: enable the corresponding switch under Permissions. Agents cannot grant themselves permissions.&#10;&#10;Processing, deletion and publishing: agent commands execute directly under enabled permissions, without another confirmation in the MCP page. Specify the exact project, videos and content in your request.&#10;&#10;Accepted but not completed: ask the agent to read status; do not repeat processing or publishing commands before checking the result.</translation></message>
+    <message><source>Không thấy server: kiểm tra đúng file cấu hình, cú pháp JSON/TOML và nạp lại agent.&#10;&#10;Không kết nối được với app: mở ReupMain, bật MCP và chạy agent bằng cùng tài khoản Windows. Chỉ mở một ReupMain dùng cùng thư mục dữ liệu.&#10;&#10;Lỗi command/không tìm thấy file: sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình mới ở đây; không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: bật lại quyền tương ứng trong Quyền truy cập. Agent không thể tự bật các quyền này.&#10;&#10;Xử lý, xóa và đăng bài: agent thực hiện lệnh trực tiếp theo quyền đang bật, không có bước xác nhận lại trong trang MCP. Hãy nêu rõ dự án, video và nội dung trong yêu cầu của bạn.&#10;&#10;Tác vụ đã nhận nhưng chưa xong: yêu cầu agent đọc trạng thái; không gửi lặp lệnh xử lý hoặc đăng bài khi chưa biết kết quả.</source><translation>Server missing: check the configuration file, JSON/TOML syntax and reload your agent.&#10;&#10;Cannot reach the app: open ReupMain, enable MCP and run the agent under the same Windows account. Use only one ReupMain window for the same data folder.&#10;&#10;Command/file not found: after updating or moving the app, copy its current configuration here; do not use paths from another computer.&#10;&#10;Missing permission: enable the corresponding switch under Permissions. Agents cannot grant themselves permissions.&#10;&#10;Processing, deletion and publishing: agent commands execute directly under enabled permissions, without another confirmation in the MCP page. Specify the exact project, videos and content in your request.&#10;&#10;Accepted but not completed: ask the agent to read status; do not repeat processing or publishing commands before checking the result.</translation></message>
     <message><source>Mở ứng dụng Codex trên máy tính → Settings → MCP servers → Add server. Đặt tên haizflow và chọn STDIO. Không chọn Streamable HTTP và không nhập URL.</source><translation>Open the Codex desktop app → Settings → MCP servers → Add server. Name it haizflow and select STDIO. Do not choose Streamable HTTP or enter a URL.</translation></message>
     <message><source>Mở Claude Code trong ứng dụng hoặc IDE bạn đang dùng, rồi mở một cuộc trò chuyện. Sao chép yêu cầu kết nối bên dưới và gửi cho Claude để thêm MCP; bạn không cần tự viết file cấu hình.</source><translation>Open Claude Code in your app or IDE, then open a conversation. Copy the connection request below and send it to Claude to add MCP; you do not need to write a configuration file.</translation></message>
     <message><source>Mở Claude Desktop → Settings → Desktop app → Manage cạnh Extensions → Local MCP servers. Ở giao diện cũ, mở Settings → Developer → Edit Config. Chọn Edit Config trong app để mở sẵn cấu hình, rồi dán mục haizflow bên dưới. Không dùng Add custom connector dành cho URL từ xa.</source><translation>Open Claude Desktop → Settings → Desktop app → Manage next to Extensions → Local MCP servers. In the older interface, open Settings → Developer → Edit Config. Use Edit Config in the app to open its configuration and paste the haizflow entry below. Do not use Add custom connector for remote URLs.</translation></message>
@@ -5817,8 +5817,8 @@ Author and owner of ReupMain.</translation>
     <message><source>Mở ứng dụng AI agent và thêm MCP</source><translation>Open your AI agent app and add MCP</translation></message>
     <message><source>Điền thông tin vào form Add server</source><translation>Fill in the Add server form</translation></message>
     <message><source>Gửi yêu cầu kết nối cho Claude Code</source><translation>Send the connection request to Claude Code</translation></message>
-    <message><source>Dán cấu hình HaizFlow có sẵn</source><translation>Paste the ready-made HaizFlow configuration</translation></message>
-    <message><source>Dán command vào ô Command. Thêm các arguments theo đúng thứ tự bên dưới, mỗi phần tử một đối số. Đây là thông tin của bản HaizFlow trên máy bạn; không cần tự soạn file.</source><translation>Paste command into Command. Add the arguments below in order, one item per argument. These values match this HaizFlow installation; no configuration file needs to be written manually.</translation></message>
+    <message><source>Dán cấu hình ReupMain có sẵn</source><translation>Paste the ready-made ReupMain configuration</translation></message>
+    <message><source>Dán command vào ô Command. Thêm các arguments theo đúng thứ tự bên dưới, mỗi phần tử một đối số. Đây là thông tin của bản ReupMain trên máy bạn; không cần tự soạn file.</source><translation>Paste command into Command. Add the arguments below in order, one item per argument. These values match this ReupMain installation; no configuration file needs to be written manually.</translation></message>
     <message><source>Dán toàn bộ yêu cầu này vào chat Claude Code. Claude sẽ thực hiện bước thêm server bằng công cụ của nó; vẫn giữ nguyên quyền duyệt thay đổi trong ứng dụng agent.</source><translation>Paste this entire request into Claude Code chat. Claude will use its tools to add the server; your agent app's approval controls still apply.</translation></message>
     <message><source>Sao chép cấu hình bên dưới vào màn hình mà agent vừa mở. Nếu đã có các server khác, chỉ thêm hoặc cập nhật mục haizflow trong mcpServers; không xóa phần còn lại và không tạo mục trùng.</source><translation>Copy the configuration below into the screen opened by your agent. If other servers already exist, add or update only haizflow under mcpServers; keep the rest and avoid duplicate entries.</translation></message>
     <message><source>Ẩn cấu hình nâng cao</source><translation>Hide advanced configuration</translation></message>
@@ -5833,18 +5833,18 @@ Author and owner of ReupMain.</translation>
     <message><source>Lưu .mcp.json rồi mở lại Claude Code trong đúng thư mục dự án. Chấp nhận server haizflow nếu được hỏi; dùng /mcp để kiểm tra trạng thái và kết nối lại.</source><translation>Save .mcp.json, then reopen Claude Code in the correct project folder. Approve the haizflow server if asked; use /mcp to check status and reconnect.</translation></message>
     <message><source>Lưu cấu hình, thoát hẳn Claude Desktop rồi mở lại. Kiểm tra server haizflow trong phần Developer và cho phép sử dụng công cụ nếu ứng dụng hỏi.</source><translation>Save the configuration, quit Claude Desktop completely and reopen it. Check the haizflow server in Developer settings and allow tools when prompted.</translation></message>
     <message><source>Lưu cấu hình rồi quay lại MCP Servers, làm mới danh sách và bật server haizflow. Nếu chưa nạp công cụ, khởi động lại Antigravity và mở cuộc trò chuyện mới.</source><translation>Save the configuration, return to MCP Servers, refresh the list and enable haizflow. If tools are still missing, restart Antigravity and open a new chat.</translation></message>
-    <message><source>Lưu cấu hình và kết nối lại server haizflow. Agent sẽ tự khởi chạy tiến trình stdio; không cần chạy thêm HaizFlow, Python hay một server HTTP bằng tay.</source><translation>Save the configuration and reconnect haizflow. The agent starts the stdio process automatically; do not manually start another HaizFlow, Python process or HTTP server.</translation></message>
+    <message><source>Lưu cấu hình và kết nối lại server haizflow. Agent sẽ tự khởi chạy tiến trình stdio; không cần chạy thêm ReupMain, Python hay một server HTTP bằng tay.</source><translation>Save the configuration and reconnect haizflow. The agent starts the stdio process automatically; do not manually start another ReupMain, Python process or HTTP server.</translation></message>
     <message><source>Bật MCP và chọn quyền</source><translation>Enable MCP and choose permissions</translation></message>
-    <message><source>Bật MCP cục bộ ở phần Quyền truy cập rồi tắt những quyền bạn không muốn cấp. Giữ HaizFlow mở; kết nối chỉ dùng được trên máy này và hết hiệu lực khi đóng app.</source><translation>Enable Local MCP under Permissions, then turn off any permissions you do not want to grant. Keep HaizFlow open; the connection works only on this computer and is disabled when the app closes.</translation></message>
+    <message><source>Bật MCP cục bộ ở phần Quyền truy cập rồi tắt những quyền bạn không muốn cấp. Giữ ReupMain mở; kết nối chỉ dùng được trên máy này và hết hiệu lực khi đóng app.</source><translation>Enable Local MCP under Permissions, then turn off any permissions you do not want to grant. Keep ReupMain open; the connection works only on this computer and is disabled when the app closes.</translation></message>
     <message><source>Mở cấu hình của agent</source><translation>Open your agent configuration</translation></message>
     <message><source>Sao chép và lưu cấu hình</source><translation>Copy and save the configuration</translation></message>
-    <message><source>File mới: dán toàn bộ cấu hình bên dưới. File đã có nội dung: chỉ thêm hoặc cập nhật mục haizflow, giữ nguyên các server khác và không tạo mục trùng. Giữ đúng command và args; đây là đường dẫn của bản HaizFlow trên máy bạn.</source><translation>New file: paste the entire configuration below. Existing file: add or update only haizflow, keep other servers and avoid duplicate entries. Keep command and args unchanged; they point to this HaizFlow installation.</translation></message>
+    <message><source>File mới: dán toàn bộ cấu hình bên dưới. File đã có nội dung: chỉ thêm hoặc cập nhật mục haizflow, giữ nguyên các server khác và không tạo mục trùng. Giữ đúng command và args; đây là đường dẫn của bản ReupMain trên máy bạn.</source><translation>New file: paste the entire configuration below. Existing file: add or update only haizflow, keep other servers and avoid duplicate entries. Keep command and args unchanged; they point to this ReupMain installation.</translation></message>
     <message><source>Nạp lại kết nối trong agent</source><translation>Reload the agent connection</translation></message>
     <message><source>Thử bằng một yêu cầu chỉ đọc</source><translation>Test a read-only request</translation></message>
-    <message><source>Nhập vào chat agent: “Gọi haizflow_status và liệt kê các dự án HaizFlow, chỉ đọc dữ liệu, không chỉnh sửa, xóa hay đăng bài.” Khi nhận được trạng thái và danh sách dự án là kết nối đã hoạt động. Không cần nhập API key để thử bước này.</source><translation>Ask your agent: “Call haizflow_status and list HaizFlow projects. Read only; do not edit, delete or publish.” Receiving the status and project list confirms the connection works. No API key is needed for this test.</translation></message>
+    <message><source>Nhập vào chat agent: “Gọi haizflow_status và liệt kê các dự án ReupMain, chỉ đọc dữ liệu, không chỉnh sửa, xóa hay đăng bài.” Khi nhận được trạng thái và danh sách dự án là kết nối đã hoạt động. Không cần nhập API key để thử bước này.</source><translation>Ask your agent: “Call haizflow_status and list ReupMain projects. Read only; do not edit, delete or publish.” Receiving the status and project list confirms the connection works. No API key is needed for this test.</translation></message>
     <message><source>Ẩn cách khắc phục</source><translation>Hide troubleshooting</translation></message>
     <message><source>Không kết nối được?</source><translation>Cannot connect?</translation></message>
-    <message><source>Không thấy server: kiểm tra đúng file cấu hình, cú pháp JSON/TOML và nạp lại agent.&#10;&#10;Không kết nối được với app: mở HaizFlow, bật MCP và chạy agent bằng cùng tài khoản Windows. Chỉ mở một HaizFlow dùng cùng thư mục dữ liệu.&#10;&#10;Lỗi command/không tìm thấy file: sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình mới ở đây; không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: bật lại quyền tương ứng trong Quyền truy cập. Agent không thể tự bật các quyền này.&#10;&#10;Xóa hoặc đăng bài đang chờ: xem đúng dự án, video, tài khoản và nội dung ở yêu cầu xác nhận trên trang MCP rồi xác nhận hoặc từ chối. Quyền đã bật không thay cho bước duyệt này.&#10;&#10;Tác vụ đã nhận nhưng chưa xong: yêu cầu agent đọc trạng thái; không gửi lặp lệnh xử lý hoặc đăng bài khi chưa biết kết quả.</source><translation>Server missing: check the configuration file, JSON/TOML syntax and reload your agent.&#10;&#10;Cannot reach the app: open HaizFlow, enable MCP and run the agent under the same Windows account. Use only one HaizFlow window for the same data folder.&#10;&#10;Command/file not found: after updating or moving the app, copy its current configuration here; do not use paths from another computer.&#10;&#10;Missing permission: enable the corresponding switch under Permissions. Agents cannot grant themselves permissions.&#10;&#10;Deletion/publishing pending: review the exact project, videos, account and content in the MCP confirmation request, then confirm or reject it. Enabled permissions do not bypass this review.&#10;&#10;Accepted but not completed: ask the agent to read status; do not repeat processing or publishing commands before checking the result.</translation></message>
+    <message><source>Không thấy server: kiểm tra đúng file cấu hình, cú pháp JSON/TOML và nạp lại agent.&#10;&#10;Không kết nối được với app: mở ReupMain, bật MCP và chạy agent bằng cùng tài khoản Windows. Chỉ mở một ReupMain dùng cùng thư mục dữ liệu.&#10;&#10;Lỗi command/không tìm thấy file: sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình mới ở đây; không dùng đường dẫn của máy khác.&#10;&#10;Thiếu quyền: bật lại quyền tương ứng trong Quyền truy cập. Agent không thể tự bật các quyền này.&#10;&#10;Xóa hoặc đăng bài đang chờ: xem đúng dự án, video, tài khoản và nội dung ở yêu cầu xác nhận trên trang MCP rồi xác nhận hoặc từ chối. Quyền đã bật không thay cho bước duyệt này.&#10;&#10;Tác vụ đã nhận nhưng chưa xong: yêu cầu agent đọc trạng thái; không gửi lặp lệnh xử lý hoặc đăng bài khi chưa biết kết quả.</source><translation>Server missing: check the configuration file, JSON/TOML syntax and reload your agent.&#10;&#10;Cannot reach the app: open ReupMain, enable MCP and run the agent under the same Windows account. Use only one ReupMain window for the same data folder.&#10;&#10;Command/file not found: after updating or moving the app, copy its current configuration here; do not use paths from another computer.&#10;&#10;Missing permission: enable the corresponding switch under Permissions. Agents cannot grant themselves permissions.&#10;&#10;Deletion/publishing pending: review the exact project, videos, account and content in the MCP confirmation request, then confirm or reject it. Enabled permissions do not bypass this review.&#10;&#10;Accepted but not completed: ask the agent to read status; do not repeat processing or publishing commands before checking the result.</translation></message>
     <message><source>Hướng dẫn kết nối</source><translation>Connection guide</translation></message>
     <message><source>Codex</source><translation>Codex</translation></message>
     <message><source>Claude Code</source><translation>Claude Code</translation></message>
@@ -5857,16 +5857,16 @@ Author and owner of ReupMain.</translation>
     <message><source>Trong Claude Desktop, mở Settings → Developer → Edit Config. Thêm haizflow vào mcpServers rồi lưu; giữ nguyên các server khác.</source><translation>In Claude Desktop, open Settings → Developer → Edit Config. Add haizflow under mcpServers and save; keep other servers unchanged.</translation></message>
     <message><source>Trong Antigravity, mở MCP Servers → Manage MCP Servers → View raw config. Thêm haizflow vào mcpServers rồi lưu.</source><translation>In Antigravity, open MCP Servers → Manage MCP Servers → View raw config. Add haizflow under mcpServers and save.</translation></message>
     <message><source>Trong ứng dụng agent, thêm server MCP loại stdio với command và args như cấu hình bên dưới. Không dùng URL hay cổng HTTP.</source><translation>In your agent application, add a stdio MCP server using the command and args below. Do not use a URL or HTTP port.</translation></message>
-    <message><source>Bật MCP trong HaizFlow</source><translation>Enable MCP in HaizFlow</translation></message>
-    <message><source>Bật MCP cục bộ ở phần Quyền truy cập. Chỉ bật thêm những quyền agent cần; giữ HaizFlow mở khi sử dụng.</source><translation>Enable Local MCP under Permissions. Grant only the permissions the agent needs, and keep HaizFlow open.</translation></message>
+    <message><source>Bật MCP trong ReupMain</source><translation>Enable MCP in ReupMain</translation></message>
+    <message><source>Bật MCP cục bộ ở phần Quyền truy cập. Chỉ bật thêm những quyền agent cần; giữ ReupMain mở khi sử dụng.</source><translation>Enable Local MCP under Permissions. Grant only the permissions the agent needs, and keep ReupMain open.</translation></message>
     <message><source>Thêm cấu hình vào agent</source><translation>Add the agent configuration</translation></message>
-    <message><source>Cấu hình MCP HaizFlow</source><translation>HaizFlow MCP configuration</translation></message>
+    <message><source>Cấu hình MCP ReupMain</source><translation>ReupMain MCP configuration</translation></message>
     <message><source>Tài liệu chính thức</source><translation>Official documentation</translation></message>
     <message><source>Đã sao chép</source><translation>Copied</translation></message>
     <message><source>Sao chép cấu hình</source><translation>Copy configuration</translation></message>
     <message><source>Kết nối lại và kiểm tra</source><translation>Reconnect and verify</translation></message>
     <message><source>Khởi động lại hoặc kết nối lại MCP trong agent. Yêu cầu agent gọi haizflow_status để kiểm tra; chưa cần quyền chỉnh sửa hay API key.</source><translation>Restart or reconnect MCP in your agent, then ask it to call haizflow_status. This check requires no editing permission or API key.</translation></message>
-    <message><source>Chưa kết nối được? Kiểm tra HaizFlow đang mở và MCP đã bật. Sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình nếu đường dẫn đã đổi. Xóa dự án và đăng mạng xã hội vẫn cần xác nhận trong trang MCP.</source><translation>Cannot connect? Check that HaizFlow is open and MCP is enabled. After updating or moving the app, copy the configuration again if its path changed. Project deletion and publishing still require confirmation on the MCP page.</translation></message>
+    <message><source>Chưa kết nối được? Kiểm tra ReupMain đang mở và MCP đã bật. Sau khi cập nhật hoặc chuyển thư mục app, sao chép lại cấu hình nếu đường dẫn đã đổi. Xóa dự án và đăng mạng xã hội vẫn cần xác nhận trong trang MCP.</source><translation>Cannot connect? Check that ReupMain is open and MCP is enabled. After updating or moving the app, copy the configuration again if its path changed. Project deletion and publishing still require confirmation on the MCP page.</translation></message>
 </context>
 <context>
     <name>McpLaunchFields</name>

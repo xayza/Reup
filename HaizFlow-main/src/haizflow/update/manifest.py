@@ -90,23 +90,23 @@ class Manifest:
                     "removed_files", "data_compatibility"}
         if not isinstance(data, dict) or set(data) != required:
             raise UpdateError("Manifest thiếu trường hoặc có trường không được hỗ trợ.")
-        if (data["product"] != "HaizFlow" or type(data["manifest_schema"]) is not int
+        if (data["product"] != "ReupMain" or type(data["manifest_schema"]) is not int
                 or data["manifest_schema"] != 1 or data["channel"] != "stable"
                 or data["platform"] != "windows" or data["architecture"] != "x64"
                 or data["package_type"] not in {"full", "delta"}):
-            raise UpdateError("Manifest không dành cho bản HaizFlow Windows x64 này.")
+            raise UpdateError("Manifest không dành cho bản ReupMain Windows x64 này.")
         target = version(data["target_version"])
         base = data["base_version"]
         if data["package_type"] == "delta":
             version(base)
             if tuple(map(int, base.split("."))) >= tuple(map(int, target.split("."))):
                 raise UpdateError("Delta không phải nâng cấp phiên bản.")
-            expected_name = f"HaizFlow-Core-{target}-windows-x64-from-{base}.zip"
+            expected_name = f"ReupMain-Core-{target}-windows-x64-from-{base}.zip"
             source = validate_files(data["base_files"])
         else:
             if base is not None or data["base_files"]:
                 raise UpdateError("Full Core không được phụ thuộc base.")
-            expected_name = f"HaizFlow-Core-{target}-windows-x64-full.zip"
+            expected_name = f"ReupMain-Core-{target}-windows-x64-full.zip"
             source = {}
         if (data["package_name"] != expected_name or type(data["package_size"]) is not int
                 or not 0 < data["package_size"] <= MAX_BYTES

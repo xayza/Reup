@@ -20,7 +20,7 @@ AppSurface {
 
     Text {
         Layout.fillWidth: true
-        text: "Mạch Hồng Hải"
+        text: "ReupMain"
         color: Theme.text
         font.family: Theme.fontFamily
         font.pixelSize: TypeScale.section
@@ -31,7 +31,7 @@ AppSurface {
 
     Text {
         Layout.fillWidth: true
-        text: qsTr("HaizFlow miễn phí, mã nguồn mở và có thể xử lý video ngay trên máy Windows.")
+        text: qsTr("ReupMain miễn phí, mã nguồn mở và có thể xử lý video ngay trên máy Windows.")
         color: Theme.textMuted
         font.family: Theme.fontFamily
         font.pixelSize: TypeScale.label
@@ -47,12 +47,8 @@ AppSurface {
 
         ExternalTextLink {
             text: "GitHub"
-            destination: "https://github.com/MachHongHai/HaizFlow"
+            destination: "https://github.com/xayza/Reup"
         }
 
-        ExternalTextLink {
-            text: "LinkedIn"
-            destination: "https://www.linkedin.com/in/machhonghai/"
-        }
     }
 }

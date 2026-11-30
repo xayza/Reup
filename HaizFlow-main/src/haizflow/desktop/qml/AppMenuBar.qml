@@ -156,7 +156,7 @@ Rectangle {
 
             objectName: "helpButton"
             glyph: "\uE897"
-            toolTipText: qsTr("Thông tin HaizFlow")
+            toolTipText: qsTr("Thông tin ReupMain")
             onPressed: root.helpWasOpenOnPress = helpMenu.visible
             onClicked: {
                 projectMenu.close();
@@ -345,14 +345,14 @@ Rectangle {
             id: guideItem
 
             text: qsTr("Hướng dẫn sử dụng")
-            onTriggered: AppController.openExternalUrl("https://github.com/MachHongHai/HaizFlow/blob/main/docs/user-guide.vi.md")
+            onTriggered: AppController.openExternalUrl("https://github.com/xayza/Reup/blob/main/HaizFlow-main/docs/user-guide.vi.md")
         }
 
         AppMenuItem {
             id: reportIssueItem
 
             text: qsTr("Báo lỗi")
-            onTriggered: AppController.openExternalUrl("https://github.com/MachHongHai/HaizFlow/issues/new")
+            onTriggered: AppController.openExternalUrl("https://github.com/xayza/Reup/issues/new")
         }
 
         MenuSeparator {}

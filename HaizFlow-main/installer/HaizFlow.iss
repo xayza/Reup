@@ -36,12 +36,12 @@
 #endif
 
 #if Ver < EncodeVer(6, 5, 0)
-  #error HaizFlow requires Inno Setup 6.5 or later for the high-DPI dark wizard.
+  #error ReupMain requires Inno Setup 6.5 or later for the high-DPI dark wizard.
 #endif
 
-#define AppName "HaizFlow"
-#define AppPublisher "Mach Hong Hai"
-#define AppUrl "https://github.com/MachHongHai/HaizFlow"
+#define AppName "ReupMain"
+#define AppPublisher "ReupMain"
+#define AppUrl "https://github.com/xayza/Reup"
 #ifndef VersionedLayout
   #define VersionedLayout "0"
 #endif
@@ -129,7 +129,7 @@ Name: "vietnamese"; MessagesFile: "compiler:Default.isl,vendor\Vietnamese.isl"; 
 Name: "english"; MessagesFile: "compiler:Default.isl,vendor\English.isl"; InfoBeforeFile: "information.en.txt"
 
 [Dirs]
-; Every HaizFlow-owned mutable path is below this directory. Inno must not
+; Every ReupMain-owned mutable path is below this directory. Inno must not
 ; remove it unless the user explicitly requests data deletion at uninstall.
 Name: "{app}\runtime"; Flags: uninsneveruninstall
 
@@ -295,14 +295,14 @@ var
   SupportLink: TNewStaticText;
   ContentTop: Integer;
 begin
-  WizardForm.Caption := UiText('Cài đặt HaizFlow', 'HaizFlow Setup');
-  WizardForm.WelcomeLabel1.Caption := UiText('Cài đặt HaizFlow', 'Install HaizFlow');
+  WizardForm.Caption := UiText('Cài đặt ReupMain', 'ReupMain Setup');
+  WizardForm.WelcomeLabel1.Caption := UiText('Cài đặt ReupMain', 'Install ReupMain');
   WizardForm.WelcomeLabel2.Caption :=
     UiText('Chỉnh video, dịch phụ đề và đăng mạng xã hội.', 'Edit videos, translate subtitles and publish to social media.') + #13#10 + #13#10 +
     UiText('Chọn thư mục cài ứng dụng. Các model được cài riêng trong Cài đặt → Gói tài nguyên.', 'Choose where to install the application. Install models separately in Settings → Resource packs.');
   WizardForm.FinishedHeadingLabel.Caption := UiText('Cài đặt hoàn tất', 'Installation complete');
   WizardForm.FinishedLabel.Caption :=
-    UiText('Mở HaizFlow để bắt đầu. Bạn có thể cài các gói tài nguyên cần dùng trong Cài đặt.', 'Installation completed. Launch HaizFlow, then install only the resource packs you need.');
+    UiText('Mở ReupMain để bắt đầu. Bạn có thể cài các gói tài nguyên cần dùng trong Cài đặt.', 'Installation completed. Launch ReupMain, then install only the resource packs you need.');
 
   CompatibilityPage := CreateCustomPage(
     wpSelectDir,
@@ -540,7 +540,7 @@ begin
 
   if IsDriveRoot(WizardDirValue) then
   begin
-    Result := UiText('Chọn thư mục như C:\HaizFlow hoặc D:\HaizFlow, không chọn gốc ổ đĩa.', 'Choose an application folder such as C:\HaizFlow or D:\HaizFlow, not the root of a drive.');
+    Result := UiText('Chọn thư mục như C:\ReupMain hoặc D:\ReupMain, không chọn gốc ổ đĩa.', 'Choose an application folder such as C:\ReupMain or D:\ReupMain, not the root of a drive.');
     exit;
   end;
 
@@ -553,9 +553,9 @@ begin
   if (not IsUpgradeTarget(WizardDirValue)) and FreshTargetHasConflictingContent(WizardDirValue) then
   begin
     Result :=
-      UiText('Thư mục đã có nội dung khác, không phải bản HaizFlow hiện có.', 'The selected folder is not empty and is not an existing HaizFlow installation.') + #13#10 + #13#10 +
-      UiText('Chọn thư mục trống hoặc tạo thư mục HaizFlow mới. Thư mục chỉ có ', 'Choose an empty folder or create a new HaizFlow subfolder. A folder containing only retained ') +
-      UiText('dữ liệu runtime được giữ lại của HaizFlow cũng có thể dùng để cài lại.', 'HaizFlow runtime data is also safe to reuse.');
+      UiText('Thư mục đã có nội dung khác, không phải bản ReupMain hiện có.', 'The selected folder is not empty and is not an existing ReupMain installation.') + #13#10 + #13#10 +
+      UiText('Chọn thư mục trống hoặc tạo thư mục ReupMain mới. Thư mục chỉ có ', 'Choose an empty folder or create a new ReupMain subfolder. A folder containing only retained ') +
+      UiText('dữ liệu runtime được giữ lại của ReupMain cũng có thể dùng để cài lại.', 'ReupMain runtime data is also safe to reuse.');
     exit;
   end;
 
@@ -570,7 +570,7 @@ begin
     if (not Exec(AddBackslash(WizardDirValue) + 'HaizFlow.exe', '--check-install {#AppVersion}',
       WizardDirValue, SW_HIDE, ewWaitUntilTerminated, ExitCode)) or (ExitCode <> 0) then
     begin
-      Result := UiText('Đóng HaizFlow và hoàn tất cập nhật đang chờ. Không thể cài đè phiên bản thấp hơn.', 'Close HaizFlow and finish any pending update. A newer installation cannot be downgraded.');
+      Result := UiText('Đóng ReupMain và hoàn tất cập nhật đang chờ. Không thể cài đè phiên bản thấp hơn.', 'Close ReupMain and finish any pending update. A newer installation cannot be downgraded.');
       exit;
     end;
   end;
@@ -584,7 +584,7 @@ begin
   begin
     Result :=
       UiText('Tài khoản Windows không có quyền ghi vào thư mục đã chọn.', 'The selected installation folder is not writable by your Windows account.') + #13#10 + #13#10 +
-      UiText('Chọn thư mục khác, ví dụ C:\HaizFlow hoặc D:\HaizFlow.', 'Choose another folder, for example C:\HaizFlow or D:\HaizFlow.');
+      UiText('Chọn thư mục khác, ví dụ C:\ReupMain hoặc D:\ReupMain.', 'Choose another folder, for example C:\ReupMain or D:\ReupMain.');
     exit;
   end;
   DeleteFile(ProbePath);
@@ -642,7 +642,7 @@ begin
   if not UninstallSilent then
     DeleteRuntimeOnUninstall :=
       MsgBox(
-        UiText('Bạn có muốn xóa vĩnh viễn dữ liệu runtime của HaizFlow không?', 'Do you also want to permanently delete HaizFlow runtime data?') + #13#10 + #13#10 +
+        UiText('Bạn có muốn xóa vĩnh viễn dữ liệu runtime của ReupMain không?', 'Do you also want to permanently delete ReupMain runtime data?') + #13#10 + #13#10 +
         UiText('Gồm cài đặt, nhật ký, cache, model đã tải và chỉ mục dự án. ', 'This includes settings, logs, caches, downloaded models and the local project index. ') +
         UiText('Không xóa các thư mục dự án lưu ở nơi khác.', 'Project folders stored elsewhere are not deleted.') + #13#10 + #13#10 +
         UiText('Chọn Không để giữ dữ liệu khi cài lại.', 'Choose No to keep the data for a future reinstall.'),
@@ -658,7 +658,7 @@ begin
   Result := Exec(ExpandConstant('{app}\HaizFlow.exe'), '--uninstall-cores',
     ExpandConstant('{app}'), SW_HIDE, ewWaitUntilTerminated, ExitCode) and (ExitCode = 0);
   if not Result then
-    MsgBox(UiText('Không thể gỡ ứng dụng an toàn. Đóng HaizFlow hoặc sửa bản cài trước. Dữ liệu được giữ nguyên.', 'Core could not be safely removed. Close HaizFlow or repair the installation first. Runtime data is preserved.'), mbError, MB_OK);
+    MsgBox(UiText('Không thể gỡ ứng dụng an toàn. Đóng ReupMain hoặc sửa bản cài trước. Dữ liệu được giữ nguyên.', 'Core could not be safely removed. Close ReupMain or repair the installation first. Runtime data is preserved.'), mbError, MB_OK);
 #endif
 end;
 
@@ -671,10 +671,10 @@ begin
 end;
 
 [Messages]
-english.SelectDirLabel3=Choose where to install HaizFlow. The Core application and resource packs you approve stay below this folder unless you move resource storage in Settings. Existing runtime data is preserved during upgrades.
+english.SelectDirLabel3=Choose where to install ReupMain. The Core application and resource packs you approve stay below this folder unless you move resource storage in Settings. Existing runtime data is preserved during upgrades.
 
 
-vietnamese.SelectDirLabel3=Chọn nơi cài HaizFlow. Dữ liệu runtime được giữ khi nâng cấp. Có thể chuyển nơi lưu tài nguyên trong Cài đặt.
+vietnamese.SelectDirLabel3=Chọn nơi cài ReupMain. Dữ liệu runtime được giữ khi nâng cấp. Có thể chuyển nơi lưu tài nguyên trong Cài đặt.
 vietnamese.WizardInfoBefore=Trước khi cài đặt
 english.WizardInfoBefore=Before installing
 vietnamese.InfoBeforeLabel=Ứng dụng, tài nguyên và dữ liệu của bạn.
@@ -685,13 +685,13 @@ vietnamese.LicenseLabel3=Đọc giấy phép đầy đủ bên dưới. Đồng 
 english.LicenseLabel3=Read the full license below. Accept it to continue installing.
 vietnamese.WizardReady=Xác nhận cài đặt
 english.WizardReady=Confirm installation
-vietnamese.ReadyLabel1=Kiểm tra các lựa chọn trước khi cài HaizFlow.
-english.ReadyLabel1=Review your choices before installing HaizFlow.
+vietnamese.ReadyLabel1=Kiểm tra các lựa chọn trước khi cài ReupMain.
+english.ReadyLabel1=Review your choices before installing ReupMain.
 
 [CustomMessages]
 vietnamese.DesktopShortcut=Tạo lối tắt trên màn hình
 english.DesktopShortcut=Create a desktop shortcut
 vietnamese.Shortcuts=Lối tắt:
 english.Shortcuts=Shortcuts:
-vietnamese.LaunchApp=Mở HaizFlow
-english.LaunchApp=Launch HaizFlow
+vietnamese.LaunchApp=Mở ReupMain
+english.LaunchApp=Launch ReupMain

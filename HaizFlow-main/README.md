@@ -131,8 +131,8 @@ ReupMain uses Qt/PySide under LGPL and FFmpeg under GPL/LGPL, depending on the c
 
 ## Support and contributions
 
-See [Help](docs/support.md) for resources, API keys and data management. You can also [send feedback or request support](https://github.com/MachHongHai/HaizFlow/issues). Never include keys or private data.
+See [Help](docs/support.md) for resources, API keys and data management. You can also [send feedback or request support](https://github.com/xayza/Reup/issues). Never include keys or private data.
 
 Source installation, testing and packaging are covered in the [development guide](docs/development.md). See the [technical documentation](docs/README.md) to contribute code.
 
-Created by **Mạch Hồng Hải (Mach Hong Hai)**. [Star the repository](https://github.com/MachHongHai/HaizFlow) to follow the project.
+ReupMain is developed in the **xayza/Reup** repository. [Star the repository](https://github.com/xayza/Reup) to follow the project.

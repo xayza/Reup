@@ -131,8 +131,8 @@ Bạn cần có quyền sử dụng video, nhạc và mẫu giọng được đ�
 
 ## Hỗ trợ và đóng góp
 
-Xem [Trợ giúp](docs/support.vi.md) để quản lý tài nguyên, API key và dữ liệu. Bạn cũng có thể [gửi góp ý hoặc yêu cầu hỗ trợ](https://github.com/MachHongHai/HaizFlow/issues). Không gửi API key hoặc dữ liệu riêng tư.
+Xem [Trợ giúp](docs/support.vi.md) để quản lý tài nguyên, API key và dữ liệu. Bạn cũng có thể [gửi góp ý hoặc yêu cầu hỗ trợ](https://github.com/xayza/Reup/issues). Không gửi API key hoặc dữ liệu riêng tư.
 
 Phần cài đặt từ mã nguồn, kiểm thử và đóng gói nằm trong [hướng dẫn phát triển](docs/development.vi.md). Xem [tài liệu kỹ thuật](docs/README.vi.md) nếu bạn muốn đóng góp mã.
 
-ReupMain do **Mạch Hồng Hải** phát triển. Bạn có thể [đánh dấu sao repository](https://github.com/MachHongHai/HaizFlow) để theo dõi dự án.
+ReupMain được phát triển trong repository **xayza/Reup**. Bạn có thể [đánh dấu sao repository](https://github.com/xayza/Reup) để theo dõi dự án.

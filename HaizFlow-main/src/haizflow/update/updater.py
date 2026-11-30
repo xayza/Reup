@@ -23,7 +23,7 @@ def prepare_latest(layout: Layout, target: str, *, client=None, progress=lambda 
     release = client.latest()
     if release["tag_name"] != "v" + target:
         raise UpdateError("Bản phát hành đã thay đổi; kiểm tra cập nhật lại.")
-    prefix = f"HaizFlow-Core-{target}-windows-x64-"
+    prefix = f"ReupMain-Core-{target}-windows-x64-"
     names = {a.get("name") for a in release["assets"] if isinstance(a, dict)}
     full_name = prefix + "full.manifest.json"
     delta_name = prefix + f"from-{active}.manifest.json"
@@ -76,7 +76,7 @@ def process_alive(pid: int) -> bool:
 
 def create_request(layout: Layout, target: str) -> str:
     token = secrets.token_hex(32)
-    atomic_json(child(layout.ipc, token + ".update.json"), {"product": "HaizFlow", "schema": 1,
+    atomic_json(child(layout.ipc, token + ".update.json"), {"product": "ReupMain", "schema": 1,
                 "target": version(target), "pid": os.getpid(), "token": token})
     return token
 
@@ -90,7 +90,7 @@ def worker_main(argv=None) -> int:
     """
     import argparse
 
-    parser = argparse.ArgumentParser(description="HaizFlow update worker")
+    parser = argparse.ArgumentParser(description="ReupMain update worker")
     parser.add_argument("--install-root", type=Path, required=True)
     parser.add_argument("--request-token", required=True)
     args = parser.parse_args(argv)
@@ -111,7 +111,7 @@ def run_request(root: Path, token: str, *, client=None, activation_timeout: floa
     layout = Layout(root)
     request = read_json(child(layout.ipc, token + ".update.json"))
     if (set(request) != {"product", "schema", "target", "pid", "token"} or request["token"] != token
-            or request["product"] != "HaizFlow" or request["schema"] != 1
+            or request["product"] != "ReupMain" or request["schema"] != 1
             or type(request["pid"]) is not int or request["pid"] <= 0):
         raise UpdateError("Yêu cầu cập nhật không hợp lệ.")
     status_path = child(layout.ipc, token + ".status.json")

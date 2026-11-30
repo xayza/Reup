@@ -12,7 +12,7 @@ AppDialog {
     readonly property int qrSize: compactLayout ? 136 : 160
 
     title: qsTr("Giới thiệu")
-    subtitle: qsTr("HaizFlow · Phiên bản %1").arg(root.controller.currentAppVersion)
+    subtitle: qsTr("ReupMain · Phiên bản %1").arg(root.controller.currentAppVersion)
     preferredWidth: 650
     maximumWidth: 680
     maximumHeight: 860
@@ -47,7 +47,7 @@ AppDialog {
                     sourceSize.height: 176
                     fillMode: Image.PreserveAspectFit
                     asynchronous: true
-                    Accessible.name: qsTr("Biểu tượng HaizFlow")
+                    Accessible.name: qsTr("Biểu tượng ReupMain")
                 }
 
                 ColumnLayout {
@@ -56,7 +56,7 @@ AppDialog {
 
                     Text {
                         Layout.fillWidth: true
-                        text: "HaizFlow"
+                        text: "ReupMain"
                         color: Theme.text
                         font.family: Theme.fontFamily
                         font.pixelSize: TypeScale.title
@@ -93,7 +93,7 @@ AppDialog {
 
             Text {
                 Layout.fillWidth: true
-                text: qsTr("Mình là Mạch Hồng Hải, nhà phát triển của HaizFlow. Nếu bạn thích ứng dụng này, đừng ngần ngại cho HaizFlow 1 sao trên Github")
+                text: qsTr("ReupMain là ứng dụng xử lý video trên Windows. Nếu bạn thích ứng dụng này, đừng ngần ngại cho ReupMain 1 sao trên GitHub")
                 color: Theme.text
                 font.family: Theme.fontFamily
                 font.pixelSize: TypeScale.control
@@ -108,116 +108,26 @@ AppDialog {
 
                 AboutLinkRow {
                     label: qsTr("Trang web")
-                    value: "haizflow.pages.dev"
-                    destination: "https://haizflow.pages.dev/"
-                    copyValue: "https://haizflow.pages.dev/"
+                    value: "github.com/xayza/Reup"
+                    destination: "https://github.com/xayza/Reup"
+                    copyValue: "https://github.com/xayza/Reup"
                 }
 
                 AboutLinkRow {
                     label: qsTr("Mã nguồn")
-                    value: "MachHongHai/HaizFlow"
-                    destination: "https://github.com/MachHongHai/HaizFlow"
-                    copyValue: "https://github.com/MachHongHai/HaizFlow"
+                    value: "xayza/Reup"
+                    destination: "https://github.com/xayza/Reup"
+                    copyValue: "https://github.com/xayza/Reup"
                 }
 
                 AboutLinkRow {
                     label: qsTr("GitHub cá nhân")
-                    value: "github.com/MachHongHai"
-                    destination: "https://github.com/MachHongHai"
-                    copyValue: "https://github.com/MachHongHai"
-                }
-
-                AboutLinkRow {
-                    label: qsTr("Email")
-                    value: "machhonghaipr@gmail.com"
-                    copyValue: "machhonghaipr@gmail.com"
-                    linkEnabled: false
-                }
-
-                AboutLinkRow {
-                    label: "LinkedIn"
-                    value: "linkedin.com/in/machhonghai"
-                    destination: "https://www.linkedin.com/in/machhonghai/"
-                    copyValue: "https://www.linkedin.com/in/machhonghai/"
+                    value: "github.com/xayza"
+                    destination: "https://github.com/xayza"
+                    copyValue: "https://github.com/xayza"
                 }
             }
 
-            Rectangle {
-                Layout.fillWidth: true
-                Layout.preferredHeight: root.qrSize + Theme.space12 * 2 + 2
-                radius: Theme.radius
-                color: Theme.surfaceStrong
-                border.width: 1
-                border.color: Theme.outlineStrong
-
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.margins: Theme.space12
-                    spacing: Theme.space16
-
-                    Rectangle {
-                        Layout.preferredWidth: root.qrSize
-                        Layout.preferredHeight: root.qrSize
-                        radius: 6
-                        color: "white"
-                        clip: true
-
-                        Image {
-                            id: donateQr
-                            anchors.fill: parent
-                            anchors.margins: 3
-                            source: "https://img.vietqr.io/image/970415-109877870173-compact.png?addInfo=Donate+cho+HaizFlow&accountName=MACH+HONG+HAI"
-                            sourceSize.width: 320
-                            sourceSize.height: 320
-                            fillMode: Image.PreserveAspectFit
-                            asynchronous: true
-                            Accessible.name: qsTr("Mã QR ủng hộ HaizFlow")
-                        }
-
-                        Text {
-                            anchors.centerIn: parent
-                            width: parent.width - Theme.space8
-                            visible: donateQr.status === Image.Error
-                            text: qsTr("Mở mã QR bằng liên kết bên cạnh")
-                            color: "#17120D"
-                            font.pixelSize: TypeScale.metadata
-                            textFormat: Text.PlainText
-                            horizontalAlignment: Text.AlignHCenter
-                            wrapMode: Text.WordWrap
-                        }
-                    }
-
-                    ColumnLayout {
-                        Layout.fillWidth: true
-                        spacing: Theme.space8
-
-                        Text {
-                            Layout.fillWidth: true
-                            text: qsTr("Ủng hộ HaizFlow")
-                            color: Theme.text
-                            font.family: Theme.fontFamily
-                            font.pixelSize: TypeScale.section
-                            font.weight: Font.DemiBold
-                            textFormat: Text.PlainText
-                        }
-
-                        Text {
-                            Layout.fillWidth: true
-                            text: qsTr("Nếu bạn muốn ủng hộ HaizFlow, đây là mã QR. Cảm ơn bạn rất nhiều! Chúc bạn một ngày tốt lành!")
-                            color: Theme.textMuted
-                            font.family: Theme.fontFamily
-                            font.pixelSize: TypeScale.label
-                            textFormat: Text.PlainText
-                            wrapMode: Text.WordWrap
-                        }
-
-                        ExternalTextLink {
-                            text: qsTr("Mở mã QR")
-                            destination: "https://img.vietqr.io/image/970415-109877870173-compact.png?addInfo=Donate+cho+HaizFlow&accountName=MACH+HONG+HAI"
-                        }
-                    }
-                }
-            }
         }
     }
 

@@ -21,15 +21,15 @@ from PySide6.QtCore import QObject, Signal
 
 from haizflow import __version__
 
-LATEST_RELEASE_API = "https://api.github.com/repos/MachHongHai/HaizFlow/releases/latest"
-RELEASES_URL = "https://github.com/MachHongHai/HaizFlow/releases"
-_RELEASE_URL_PREFIX = "https://github.com/MachHongHai/HaizFlow/releases/"
+LATEST_RELEASE_API = "https://api.github.com/repos/xayza/Reup/releases/latest"
+RELEASES_URL = "https://github.com/xayza/Reup/releases"
+_RELEASE_URL_PREFIX = "https://github.com/xayza/Reup/releases/"
 _DOWNLOAD_URL_PREFIX = _RELEASE_URL_PREFIX + "download/"
 
 
 def installer_asset(payload: dict, version: str) -> dict:
     """Accept only this release's signed Windows setup with an API checksum."""
-    name = f"HaizFlow-{version}-Setup.exe"
+    name = f"ReupMain-{version}-Setup.exe"
     tag = str(payload.get("tag_name") or "")
     assets = payload.get("assets")
     for asset in assets if isinstance(assets, list) else []:
@@ -195,7 +195,7 @@ class AppUpdateController(QObject):
         elif not self.available:
             return False
         elif not getattr(sys, "frozen", False) or sys.platform != "win32":
-            self._error = "Cập nhật trực tiếp chỉ dùng trong bản HaizFlow đã cài đặt."
+            self._error = "Cập nhật trực tiếp chỉ dùng trong bản ReupMain đã cài đặt."
         elif not self._installer:
             self._error = "Bản phát hành chưa có bộ cài Windows kèm mã kiểm tra. Hãy xem chi tiết cập nhật."
         else:
@@ -327,7 +327,7 @@ class AppUpdateController(QObject):
             partial = Path(name)
             digest = hashlib.sha256()
             downloaded = 0
-            request = urllib.request.Request(asset["url"], headers={"User-Agent": f"HaizFlow/{self.current_version}"})
+            request = urllib.request.Request(asset["url"], headers={"User-Agent": f"ReupMain/{self.current_version}"})
             with urllib.request.urlopen(request, timeout=30) as response, partial.open("wb") as target:
                 final_url = urlparse(response.geturl())
                 if final_url.scheme != "https" or final_url.hostname not in {
@@ -382,7 +382,7 @@ class AppUpdateController(QObject):
                         LATEST_RELEASE_API,
                         headers={
                             "Accept": "application/vnd.github+json",
-                            "User-Agent": f"HaizFlow/{self.current_version}",
+                            "User-Agent": f"ReupMain/{self.current_version}",
                         },
                     )
                     with urllib.request.urlopen(request, timeout=8) as response:
@@ -426,7 +426,7 @@ class AppUpdateController(QObject):
         if self._installer_process is not None and self._installer_process.poll() is not None:
             self._installer_process = None
             self._state = "available"
-            self._error = "Bộ cài đã đóng. Nếu cập nhật thành công, hãy khởi động lại HaizFlow."
+            self._error = "Bộ cài đã đóng. Nếu cập nhật thành công, hãy khởi động lại ReupMain."
             self.changed.emit()
         # Apply only on Qt's thread; the workers never mutate QML properties.
         for _ in range(128):

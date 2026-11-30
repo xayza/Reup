@@ -1,4 +1,4 @@
-# Sử dụng HaizFlow
+# Sử dụng ReupMain
 
 [Trang chính](../README.vi.md) · [Cài đặt](install.vi.md) · [English](user-guide.md)
 
@@ -116,7 +116,7 @@ Dùng nút kính lúp hoặc con lăn chuột để phóng to/thu nhỏ. Khi ph�
 
 Nghe và xem ít nhất vài đoạn: câu đầu, lúc chuyển người nói, chỗ có nhạc và cuối video. Kiểm tra font, vùng phụ đề, watermark và âm lượng.
 
-Chọn **Xuất**, chọn chất lượng và nơi lưu. Nếu tệp đã có, ứng dụng yêu cầu xác nhận ghi đè. Lưu bản xuất ngoài các thư mục dữ liệu dự án do HaizFlow quản lý để giữ bản sao độc lập. Xuất không tự chạy thêm các công cụ AI bạn chưa chọn.
+Chọn **Xuất**, chọn chất lượng và nơi lưu. Nếu tệp đã có, ứng dụng yêu cầu xác nhận ghi đè. Lưu bản xuất ngoài các thư mục dữ liệu dự án do ReupMain quản lý để giữ bản sao độc lập. Xuất không tự chạy thêm các công cụ AI bạn chưa chọn.
 
 ## Đăng mạng xã hội
 
@@ -128,7 +128,7 @@ Nền tảng và dịch vụ Zernio có hạn mức, chi phí và quy định ri
 
 ## Kết nối AI agent
 
-Mở **Cài đặt → MCP** để kết nối agent tương thích và giữ HaizFlow mở. Xem lại quyền trước khi yêu cầu xử lý, xóa hoặc đăng bài. Xem [hướng dẫn MCP có ảnh](mcp.vi.md).
+Mở **Cài đặt → MCP** để kết nối agent tương thích và giữ ReupMain mở. Xem lại quyền trước khi yêu cầu xử lý, xóa hoặc đăng bài. Xem [hướng dẫn MCP có ảnh](mcp.vi.md).
 
 ## Thông báo lỗi và log kỹ thuật
 

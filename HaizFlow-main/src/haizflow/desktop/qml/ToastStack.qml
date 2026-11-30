@@ -16,7 +16,7 @@ Item {
                 if (toastModel.get(i).messageText === detail) return;
         }
         while (toastModel.count >= maximumVisible) toastModel.remove(0);
-        toastModel.append({titleText: String(title || "HaizFlow"), messageText: detail,
+        toastModel.append({titleText: String(title || "ReupMain"), messageText: detail,
             toneName: String(tone || "info"), technicalLog: String(logText || ""),
             timeoutMs: Math.max(1600, Number(duration || defaultDuration))});
     }

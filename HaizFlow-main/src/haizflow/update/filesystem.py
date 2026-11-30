@@ -156,7 +156,7 @@ def file_lock(path: Path):
                 import fcntl
                 fcntl.flock(stream.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError as exc:
-            raise UpdateError("Một tiến trình HaizFlow khác đang quản lý cập nhật.") from exc
+            raise UpdateError("Một tiến trình ReupMain khác đang quản lý cập nhật.") from exc
         try:
             yield
         finally:

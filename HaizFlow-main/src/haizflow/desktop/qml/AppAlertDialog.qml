@@ -18,14 +18,14 @@ AppDialog {
     maximumWidth: 520
 
     function showAlert(alertTitle, message, level, logText) {
-        const next = {title: alertTitle || "HaizFlow", message: message || "", level: level || "information", log: logText || ""};
+        const next = {title: alertTitle || "ReupMain", message: message || "", level: level || "information", log: logText || ""};
         if (visible) {
             if (alertMessage === next.message) return;
             if (pendingErrors.some(item => item.message === next.message)) return;
             if (pendingErrors.length < 8) pendingErrors = pendingErrors.concat([next]);
             return;
         }
-        title = alertTitle || "HaizFlow"
+        title = alertTitle || "ReupMain"
         alertMessage = message || ""
         severity = level || "information"
         technicalLog = logText || ""

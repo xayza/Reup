@@ -13,8 +13,8 @@ from urllib.parse import urlparse
 from .filesystem import UpdateError, child, no_links, version
 from .manifest import Manifest
 
-API = "https://api.github.com/repos/MachHongHai/HaizFlow/releases/latest"
-REPOSITORY = "https://github.com/MachHongHai/HaizFlow"
+API = "https://api.github.com/repos/xayza/Reup/releases/latest"
+REPOSITORY = "https://github.com/xayza/Reup"
 CDN_HOSTS = {"release-assets.githubusercontent.com", "objects.githubusercontent.com"}
 
 
@@ -24,7 +24,7 @@ def allowed_url(url: str, *, api: bool = False) -> None:
             or parsed.fragment or (api and url != API)):
         raise UpdateError("Nguồn tải cập nhật không được phép.")
     if not api and not (parsed.hostname in CDN_HOSTS or (
-            parsed.hostname == "github.com" and parsed.path.startswith("/MachHongHai/HaizFlow/releases/download/"))):
+            parsed.hostname == "github.com" and parsed.path.startswith("/xayza/Reup/releases/download/"))):
         raise UpdateError("Nguồn tải cập nhật không được phép.")
 
 
@@ -44,7 +44,7 @@ class GitHubClient:
 
     def latest(self) -> dict:
         request = urllib.request.Request(API, headers={"Accept": "application/vnd.github+json",
-            "User-Agent": "HaizFlow-CoreUpdater/1", "X-GitHub-Api-Version": "2026-03-10"})
+            "User-Agent": "ReupMain-CoreUpdater/1", "X-GitHub-Api-Version": "2026-03-10"})
         with self.opener(request, timeout=15) as response:
             if response.geturl() != API:
                 raise UpdateError("GitHub API trả về nguồn không được phép.")
@@ -85,7 +85,7 @@ class GitHubClient:
         digest = hashlib.sha256()
         count = 0
         try:
-            request = urllib.request.Request(asset["url"], headers={"User-Agent": "HaizFlow-CoreUpdater/1"})
+            request = urllib.request.Request(asset["url"], headers={"User-Agent": "ReupMain-CoreUpdater/1"})
             with self.opener(request, timeout=30) as response, partial.open("wb") as output:
                 allowed_url(response.geturl())
                 for block in iter(lambda: response.read(1024 * 1024), b""):
