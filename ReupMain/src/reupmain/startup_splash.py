@@ -182,7 +182,7 @@ class StartupSplash:
                     gdi.GetTextExtentPoint32W(dc, part, len(part), c.byref(size))
                     sizes.append(size.cx)
                 wordmark_x = (width - sum(sizes)) // 2
-                for part, part_width, shade in zip(("Reup", "Main"), sizes, ("#F6F4EF", "#FFB65D")):
+                for part, part_width, shade in zip(("Reup", "Main"), sizes, ("#F6F4EF", "#E879F9")):
                     gdi.SetTextColor(dc, color(shade))
                     rect = w.RECT(wordmark_x, px(174), wordmark_x + part_width, px(223))
                     user.DrawTextW(dc, part, -1, c.byref(rect), 4 | 32)
@@ -202,8 +202,8 @@ class StartupSplash:
                 x = round(left - segment + phase * (right - left + segment)) if animation.value else (left + right - segment) // 2
                 clip = gdi.CreateRoundRectRgn(left, top, right + 1, bottom + 1, px(5), px(5))
                 gdi.SelectClipRgn(dc, clip)
-                vertices = (Vertex * 2)(Vertex(x, top, 0xFFFF, 0x6C6C, 0x2626, 0),
-                                        Vertex(x + segment, bottom, 0xFFFF, 0xE0E0, 0xA0A0, 0))
+                vertices = (Vertex * 2)(Vertex(x, top, 0xA0A0, 0x2C2C, 0xFFFF, 0),
+                                        Vertex(x + segment, bottom, 0xFFFF, 0x3D3D, 0xB0B0, 0))
                 gradient = GradientRectangle(0, 1)
                 gradient_fill(dc, vertices, 2, c.byref(gradient), 1, 0)
                 gdi.SelectClipRgn(dc, None)
