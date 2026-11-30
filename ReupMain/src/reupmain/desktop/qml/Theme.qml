@@ -6,8 +6,8 @@ QtObject {
 
     readonly property string fontFamily: "Segoe UI Variable"
 
-    // Graphite Studio. Neutral surfaces carry hierarchy; the interactive
-    // accent follows the Windows wallpaper color.
+    // Surfaces and the interactive accent both follow the Windows
+    // wallpaper color, tinted dark like the Windows Settings theme.
     property color wallpaperAccent: "#C4915E"
 
     function _linearChannel(value) {
@@ -28,23 +28,23 @@ QtObject {
             1
         );
     }
-    readonly property color window: "#11100F"
-    readonly property color surface: "#1B1A18"
-    readonly property color surfaceElevated: "#211F1C"
-    readonly property color surfaceMuted: "#292620"
-    readonly property color surfaceStrong: "#302C27"
-    readonly property color input: "#171614"
-    readonly property color sidebar: "#161513"
-    readonly property color sidebarHover: "#211F1C"
+    readonly property color window: _blend("#0E0E12", wallpaperAccent, 0.20)
+    readonly property color surface: _blend("#16161D", wallpaperAccent, 0.16)
+    readonly property color surfaceElevated: _blend("#1C1C24", wallpaperAccent, 0.16)
+    readonly property color surfaceMuted: _blend("#23232E", wallpaperAccent, 0.18)
+    readonly property color surfaceStrong: _blend("#2B2B38", wallpaperAccent, 0.20)
+    readonly property color input: _blend("#121218", wallpaperAccent, 0.14)
+    readonly property color sidebar: _blend("#13131A", wallpaperAccent, 0.18)
+    readonly property color sidebarHover: _blend("#1E1E28", wallpaperAccent, 0.18)
     readonly property color sidebarSelected: _blend(surface, wallpaperAccent, 0.24)
-    readonly property color topBar: "#161513"
-    readonly property color windowCaptionHover: "#292620"
-    readonly property color windowCaptionPressed: "#332F2A"
+    readonly property color topBar: _blend("#13131A", wallpaperAccent, 0.18)
+    readonly property color windowCaptionHover: _blend("#23232E", wallpaperAccent, 0.18)
+    readonly property color windowCaptionPressed: _blend("#2B2B38", wallpaperAccent, 0.20)
     readonly property color windowCloseHover: "#c42b1c"
     readonly property color windowClosePressed: "#a4262c"
-    readonly property color outline: "#48423A"
-    readonly property color outlineStrong: "#665F55"
-    readonly property color divider: "#332F2A"
+    readonly property color outline: _blend("#3A3A48", wallpaperAccent, 0.30)
+    readonly property color outlineStrong: _blend("#55556A", wallpaperAccent, 0.32)
+    readonly property color divider: _blend("#262633", wallpaperAccent, 0.22)
 
     readonly property color text: "#F2EFE9"
     readonly property color textMuted: "#B8B1A6"

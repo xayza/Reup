@@ -232,6 +232,16 @@ view.close()
     def test_graphite_text_and_wallpaper_accent_contrast(self):
         theme = (QML_DIR / "Theme.qml").read_text(encoding="utf-8")
         colors = dict(re.findall(r"readonly property color (\w+): \"(#[0-9A-Fa-f]{6})\"", theme))
+        default_accent = re.search(r"property color wallpaperAccent: \"(#[0-9A-Fa-f]{6})\"", theme).group(1)
+        def _rgb(value):
+            return tuple(int(value[index:index + 2], 16) for index in (1, 3, 5))
+        for name, base, amount in re.findall(
+            r"readonly property color (\w+): _blend\(\"(#[0-9A-Fa-f]{6})\", wallpaperAccent, ([0-9.]+)\)", theme
+        ):
+            first, second = _rgb(base), _rgb(default_accent)
+            colors[name] = "#" + "".join(
+                f"{round(a + (b - a) * float(amount)):02X}" for a, b in zip(first, second)
+            )
         for foreground, background, minimum in (
             ("text", "window", 4.5),
             ("text", "surface", 4.5),
