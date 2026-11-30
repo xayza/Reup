@@ -1067,6 +1067,11 @@ class ResourcePackManager:
                 "MODELS_DIR": str(smoke_root / "models"),
                 "REUPMAIN_TMP_DIR": str(smoke_root / "tmp"),
                 "REUPMAIN_SMOKE_TEST": "1",
+                # Downloaded engines predate the ReupMain rename and read
+                # the legacy variable names.
+                "HAIZFLOW_HOME": smoke,
+                "HAIZFLOW_INSTALL_ROOT": smoke,
+                "HAIZFLOW_SMOKE_TEST": "1",
             })
             process = subprocess.Popen(
                 [str(executable), *command[1:]],

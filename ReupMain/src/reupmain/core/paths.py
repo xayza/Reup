@@ -102,6 +102,8 @@ def engine_environment() -> dict[str, str]:
                      "REUPMAIN_INSTALL_ROOT", "REUPMAIN_RESOURCE_ROOT", "REUPMAIN_SMOKE_TEST"):
             environment.pop(name, None)
         environment["REUPMAIN_ENGINE_APP_ROOT"] = str(root)
+        # Engines downloaded from pre-rename releases read the legacy name.
+        environment["HAIZFLOW_ENGINE_APP_ROOT"] = str(root)
     return environment
 
 
