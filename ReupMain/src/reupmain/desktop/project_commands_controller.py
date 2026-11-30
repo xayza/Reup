@@ -444,6 +444,32 @@ class ProjectCommandsController:
         host.appAlertRequested.emit("Đã nhập SRT", f"{count} đoạn phụ đề đã hiển thị. Có thể tạo giọng hoặc dịch tiếp.", "info")
         return True
 
+    def import_selected_translation(self, path="", video_id="") -> bool:
+        from reupmain.pipeline.manual_tools import import_external_translation
+
+        host = self._host
+        if self._srt_busy(editing=True):
+            host.appAlertRequested.emit("Đang xử lý", "Chờ tác vụ hoàn tất trước khi nhập bản dịch.", "warning")
+            return False
+        video = host._selected_video()
+        if not video or video.project_type != "manual" or video_id and video_id != video.video_id:
+            host.appAlertRequested.emit("Chưa có video nguồn", "Hãy nhập video trước khi nhập bản dịch.", "warning")
+            return False
+        if not path:
+            path, _ = QFileDialog.getOpenFileName(
+                None, "Nhập bản dịch", native_media_dialog_directory(), "Bản dịch (*.txt *.srt)"
+            )
+        if not path or self._srt_busy(editing=True) or getattr(host._selected_video(), "video_id", "") != video.video_id:
+            return False
+        try:
+            count = import_external_translation(video.video_id, path)
+        except (OSError, ValueError, RuntimeError) as exc:
+            host.appAlertRequested.emit("Không thể nhập bản dịch", str(exc), "warning")
+            return False
+        self._refresh_srt_workspace(video.video_id)
+        host.appAlertRequested.emit("Đã nhập bản dịch", f"{count} câu đã ghép vào phụ đề. Có thể tạo giọng tiếp.", "info")
+        return True
+
     def remove_selected_srt(self, video_id="", *, confirm=True) -> bool:
         from reupmain.services import subtitle_import
 

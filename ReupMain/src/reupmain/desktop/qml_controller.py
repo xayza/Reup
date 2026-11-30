@@ -4851,6 +4851,11 @@ class ReupMainController(QObject):
     def chooseSrtImportFile(self):
         return ReupMainController._project_commands_for(self).choose_srt_import_file()
 
+    @Slot(result=bool)
+    @Slot(str, str, result=bool)
+    def importSelectedTranslation(self, path="", video_id=""):
+        return ReupMainController._project_commands_for(self).import_selected_translation(str(path), str(video_id))
+
     @Slot(str, result=bool)
     def removeSelectedSrt(self, video_id):
         return ReupMainController._project_commands_for(self).remove_selected_srt(str(video_id))

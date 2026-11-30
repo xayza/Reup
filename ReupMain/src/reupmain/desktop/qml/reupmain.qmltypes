@@ -2527,6 +2527,8 @@ Module {
         Method { name: "importSelectedSrt"; type: "bool" }
         Method { name: "importSelectedSrt"; type: "bool"; Parameter { name: "path"; type: "QString" } Parameter { name: "language"; type: "QString" } Parameter { name: "video_id"; type: "QString" } }
         Method { name: "chooseSrtImportFile"; type: "QVariantMap" }
+        Method { name: "importSelectedTranslation"; type: "bool" }
+        Method { name: "importSelectedTranslation"; type: "bool"; Parameter { name: "path"; type: "QString" } Parameter { name: "video_id"; type: "QString" } }
         Method { name: "removeSelectedSrt"; type: "bool"; Parameter { name: "video_id"; type: "QString" } }
         Method { name: "srtExportSettings"; type: "QVariantMap" }
         Property { name: "manualHasImportedSrt"; type: "bool"; isReadonly: true }

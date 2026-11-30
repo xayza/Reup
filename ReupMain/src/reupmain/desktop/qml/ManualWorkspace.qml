@@ -1045,17 +1045,22 @@ Item {
             {label: qsTr("Xóa SRT"), stageIndex: 10,
                 enabled: AppController.manualHasImportedSrt && !AppController.isProcessing && !AppController.isSelectedVideoQueued
                     && !AppController.videoExportBusy && !AppController.mediaImportBusy},
+            {label: qsTr("Nhập bản dịch"), stageIndex: 11,
+                enabled: !AppController.isProcessing && !AppController.isSelectedVideoQueued
+                    && !AppController.videoExportBusy && !AppController.mediaImportBusy},
             {label: qsTr("Xuất SRT"), stageIndex: 8,
                 enabled: !AppController.isProcessing && !AppController.isSelectedVideoQueued
                     && !AppController.videoExportBusy && !AppController.mediaImportBusy}]
         currentIndex: root.selectedStageIndex
         onToolSelected: function(index) {
-            if (index === 8 || index === 9 || index === 10) {
+            if (index === 8 || index === 9 || index === 10 || index === 11) {
                 if (AppController.isProcessing || AppController.isSelectedVideoQueued
                         || AppController.videoExportBusy || AppController.mediaImportBusy)
                     return;
                 root.dismissSubtitleEditor();
-                if (index === 9)
+                if (index === 11)
+                    AppController.importSelectedTranslation();
+                else if (index === 9)
                     srtImportLoader.invoke("openForSelection");
                 else if (index === 10)
                     AppController.removeSelectedSrt(AppController.selectedVideoId);

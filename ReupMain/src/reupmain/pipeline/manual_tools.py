@@ -1842,6 +1842,51 @@ def _run_translation(video, reporter) -> None:
     _replace_subtitles_from_translation(video.video_id, cached["resolved_outputs"]["segments"])
 
 
+def import_external_translation(video_id: str, path: str) -> int:
+    """Publish a user-supplied translation file as the translation result."""
+    import hashlib
+
+    from reupmain.services.translation_import import apply_translation, parse_translation_file
+
+    video = video_store.get_video(video_id)
+    if video is None:
+        raise RuntimeError("Không tìm thấy video.")
+    recognition = manual_artifacts.resolve(video_id, "recognition", recognition_signature(video))
+    if not recognition:
+        raise RuntimeError("Hãy chạy Nhận dạng trước khi nhập bản dịch.")
+    source = json.loads(Path(recognition["resolved_outputs"]["segments"]).read_text(encoding="utf-8"))
+    if not isinstance(source, list) or not source:
+        raise RuntimeError("Không có câu nguồn để ghép bản dịch.")
+    texts = parse_translation_file(path)
+    translated = apply_translation(source, texts)
+    file_digest = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    generations = dict(getattr(video, "manual_tool_generations", {}) or {})
+    generations["translation"] = int(generations.get("translation", 0) or 0) + 1
+    video_store.update_video(video_id, manual_tool_generations=generations)
+    video = video_store.get_video(video_id) or video
+    staging = manual_artifacts.create_staging_directory(video_id, "translation")
+    try:
+        (staging / "translated-segments.json").write_text(
+            json.dumps(translated, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        published = manual_artifacts.publish(
+            video_id,
+            "translation",
+            translation_signature(video),
+            staging,
+            {"segments": "translated-segments.json"},
+            inputs=[recognition["artifact_id"]],
+            config_fingerprint=manual_artifacts.signature(
+                getattr(video, "target_language", "vi"), "external-translation-v1", file_digest
+            ),
+        )
+    finally:
+        manual_artifacts.discard_staging_directory(staging)
+    _replace_subtitles_from_translation(video_id, published["resolved_outputs"]["segments"])
+    video_store.log_to_video(video_id, f"Imported external translation: {len(translated)} sentences.", component="MANUAL")
+    return len(translated)
+
+
 def _run_subtitle(video, _reporter) -> None:
     from reupmain.services.subtitle_import import has_import
 
