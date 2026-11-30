@@ -34,6 +34,19 @@ Item {
         root.projectModel.statusFilter = "all";
     }
 
+    Shortcut {
+        sequence: "Ctrl+K"
+        onActivated: {
+            searchField.forceActiveFocus(Qt.ShortcutFocusReason);
+            searchField.selectAll();
+        }
+    }
+
+    Shortcut {
+        sequence: "Ctrl+N"
+        onActivated: newProjectMenu.open()
+    }
+
     Component.onCompleted: syncFilters()
     onVisibleChanged: {
         if (visible)

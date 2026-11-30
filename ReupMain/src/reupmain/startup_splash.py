@@ -177,12 +177,12 @@ class StartupSplash:
                     gdi.DeleteObject(clip)
                 previous_font = gdi.SelectObject(dc, fonts[0])
                 sizes = []
-                for part in ("Haiz", "Flow"):
+                for part in ("Reup", "Main"):
                     size = w.SIZE()
                     gdi.GetTextExtentPoint32W(dc, part, len(part), c.byref(size))
                     sizes.append(size.cx)
                 wordmark_x = (width - sum(sizes)) // 2
-                for part, part_width, shade in zip(("Haiz", "Flow"), sizes, ("#F6F4EF", "#FFB65D")):
+                for part, part_width, shade in zip(("Reup", "Main"), sizes, ("#F6F4EF", "#FFB65D")):
                     gdi.SetTextColor(dc, color(shade))
                     rect = w.RECT(wordmark_x, px(174), wordmark_x + part_width, px(223))
                     user.DrawTextW(dc, part, -1, c.byref(rect), 4 | 32)

@@ -12,6 +12,15 @@ ColumnLayout {
 
     spacing: Theme.space8
 
+    FluentIcon {
+        Layout.alignment: Qt.AlignHCenter
+        Layout.preferredWidth: 28
+        Layout.preferredHeight: 28
+        name: root.iconName
+        iconColor: Theme.textSubtle
+        iconSize: 26
+    }
+
     Text {
         Layout.fillWidth: true
         text: root.title

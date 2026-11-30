@@ -62,9 +62,9 @@ def render(*, preview: Path | None = None) -> None:
         font.setPixelSize(80)
         font.setWeight(QFont.Weight.DemiBold)
         painter.setFont(font)
-        widths = [painter.fontMetrics().horizontalAdvance(part) for part in ("Haiz", "Flow")]
+        widths = [painter.fontMetrics().horizontalAdvance(part) for part in ("Reup", "Main")]
         x = (image.width() - sum(widths)) / 2
-        for part, width, color in zip(("Haiz", "Flow"), widths, ("#f6f4ef", "#ffb65d")):
+        for part, width, color in zip(("Reup", "Main"), widths, ("#f6f4ef", "#ffb65d")):
             painter.setPen(QColor(color))
             painter.drawText(QRectF(x, 348, width, 100), part)
             x += width

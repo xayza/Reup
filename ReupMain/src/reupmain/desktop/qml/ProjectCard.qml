@@ -37,7 +37,7 @@ Control {
         radius: Theme.radius
         color: hoverHandler.hovered ? Theme.surfaceMuted : Theme.surface
         border.width: root.visualFocus ? 2 : 1
-        border.color: root.visualFocus ? Theme.controlFocus : hoverHandler.hovered ? Theme.outlineStrong : Theme.outline
+        border.color: root.visualFocus ? Theme.controlFocus : hoverHandler.hovered ? Theme.interactiveOutline : Theme.outline
     }
     focusPolicy: Qt.TabFocus
     Accessible.role: Accessible.Button
@@ -223,6 +223,14 @@ Control {
             RowLayout {
                 Layout.fillWidth: true
                 spacing: Theme.space8
+
+                Rectangle {
+                    Layout.preferredWidth: 8
+                    Layout.preferredHeight: 8
+                    Layout.alignment: Qt.AlignVCenter
+                    radius: 4
+                    color: root.statusColor
+                }
 
                 Text {
                     Layout.fillWidth: true

@@ -40,7 +40,7 @@ Rectangle {
                 Layout.fillWidth: true
                 spacing: 0
                 Text {
-                    text: "Haiz"
+                    text: "Reup"
                     color: Theme.text
                     font.family: Theme.fontFamily
                     font.pixelSize: TypeScale.section
@@ -48,7 +48,7 @@ Rectangle {
                     textFormat: Text.PlainText
                 }
                 Text {
-                    text: "Flow"
+                    text: "Main"
                     color: Theme.interactive
                     font.family: Theme.fontFamily
                     font.pixelSize: TypeScale.section
@@ -80,12 +80,12 @@ Rectangle {
                 objectName: "workspaceNav_" + modelData.key
                 required property var modelData
                 Layout.fillWidth: true
-                Layout.preferredHeight: 36
+                Layout.preferredHeight: 40
                 focusPolicy: Qt.TabFocus
                 padding: 0
                 background: Rectangle {
                     objectName: "workspaceNavigationBackground"
-                    radius: Theme.radiusTiny
+                    radius: Theme.radiusSmall
                     color: root.currentSection === navItem.modelData.key ? Theme.sidebarSelected
                         : navHover.hovered ? Theme.sidebarHover : "transparent"
                     border.width: navItem.visualFocus ? 2 : 0
@@ -113,7 +113,6 @@ Rectangle {
                     spacing: Theme.space12
 
                     FluentIcon {
-                        visible: root.compact
                         Layout.preferredWidth: root.compact ? parent.width : 18
                         Layout.preferredHeight: 18
                         name: navItem.modelData.icon
