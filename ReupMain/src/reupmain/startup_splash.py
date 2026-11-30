@@ -139,10 +139,10 @@ class StartupSplash:
         px = lambda value: round(value * scale)
         width, height = px(600), px(338)
         color = lambda rgb: int(rgb[1:3], 16) | int(rgb[3:5], 16) << 8 | int(rgb[5:7], 16) << 16
-        brushes = [gdi.CreateSolidBrush(color(value)) for value in ("#100C09", "#37251B")]
+        brushes = [gdi.CreateSolidBrush(color(value)) for value in ("#171126", "#2A2140")]
         font_family = "Segoe UI Variable" if (Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts/SegUIVar.ttf").is_file() else "Segoe UI"
         fonts = [gdi.CreateFontW(-px(size), 0, 0, 0, weight, 0, 0, 0, 1, 0, 0, 5, 0,
-                                font_family) for size, weight in ((40, 600), (16, 400))]
+                                font_family) for size, weight in ((38, 700), (15, 400))]
         artwork_path = self.icon_path.with_name("startup-splash.bmp") if self.icon_path else None
         background_bitmap = user.LoadImageW(None, str(artwork_path), 0, 0, 0, 0x2010) if artwork_path and artwork_path.is_file() else None
         background_dc = gdi.CreateCompatibleDC(None) if background_bitmap else None
@@ -182,13 +182,13 @@ class StartupSplash:
                     gdi.GetTextExtentPoint32W(dc, part, len(part), c.byref(size))
                     sizes.append(size.cx)
                 wordmark_x = (width - sum(sizes)) // 2
-                for part, part_width, shade in zip(("Reup", "Main"), sizes, ("#F6F4EF", "#E879F9")):
+                for part, part_width, shade in zip(("Reup", "Main"), sizes, ("#FFFFFF", "#C084FC")):
                     gdi.SetTextColor(dc, color(shade))
                     rect = w.RECT(wordmark_x, px(174), wordmark_x + part_width, px(223))
                     user.DrawTextW(dc, part, -1, c.byref(rect), 4 | 32)
                     wordmark_x += part_width
                 gdi.SelectObject(dc, previous_font)
-                for text, y, font, shade in ((self.status, 221, fonts[1], "#DED2C4"),):
+                for text, y, font, shade in ((self.status, 221, fonts[1], "#C9C2D8"),):
                     previous = gdi.SelectObject(dc, font)
                     gdi.SetTextColor(dc, color(shade))
                     rect = w.RECT(px(24), px(y), width - px(24), px(y + 38))
