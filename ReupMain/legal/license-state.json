@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "active_source_license": "LicenseRef-ReupMain-Source-Available-1.0",
+  "active_license_sha256": "52b005918491188370e3e1c588f995095c4a27bc512b90b8656e200e783c2058",
+  "proposed_source_license": "LicenseRef-ReupMain-Source-Available-1.0",
+  "proposal_status": "adopted",
+  "owner_approval": {
+    "approved_by": "Sơn Đào",
+    "approved_at": "2026-10-01",
+    "basis": "Explicit owner approval and request to clarify redistribution and commercial software restrictions",
+    "language_precedence": "vi"
+  },
+  "effective_release": "1.0.6 scoped batch/API/clone fixes and deferred versioned bootstrap refresh; publication tracked by GitHub release state",
+  "public_release_review": {
+    "approved_by": "Codex (scoped technical packaging review, not independent legal certification)",
+    "approved_at": "2026-11-17",
+    "source_commit": "671c0ae plus reviewed 1.0.6 cancellation, batch and bootstrap refresh changes; final clean commits are bound by BUILD-INFO and engine hashes",
+    "release_version": "1.0.6",
+    "owner_release_authorization": "Direct owner request to push, build and publish the next release with updates from 1.0.2. Also support 1.0.3/1.0.4; preserve prior releases and immutable assets.",
+    "publication_condition": "Follow legal/reviews/release-1.0.6.md. Retain complete ThirdPartySources 1.0.0 for unchanged FFmpeg/Qt, all earlier assets, OFL font notices, MIT MCP dependency notices, ONNX Runtime notices and separate DirectML 1.15.4 binary terms. Retain OmniVoice noncommercial restrictions and generated-reference provenance. Rebuild CPU 19/CUDA 21 and retain OCR 10, measure/hash actual archives and pin immutable 1.0.6 URLs for rebuilt packs. Build Core and bootstrap from the same clean commit. Require full source/QML and dependency audits, strict legal/resource checks, native frozen engine/Core/installer acceptance, Full/Delta upgrades from 1.0.2 onward, health, rollback, data preservation and public digest/download verification. Preserve unsigned caveats. No blocker or license restriction is waived; not independent legal certification or an all-machine claim.",
+    "clearances": {
+      "owned-code-and-contributor-scope": {
+        "path": "legal/reviews/application-scope-2026-10-06.md",
+        "sha256": "6b0fe2a12dcd98ff41452c492175eb45ea608aff2e5cc95ce00d5072a3443eba"
+      },
+      "omnivoice-noncommercial-checkpoint-and-preview-assets": {
+        "path": "legal/reviews/owner-assets-and-omnivoice-2026-10-04.md",
+        "sha256": "2450483943259a0fc722200108ac30c58760bfd13265297c7d516b1a02f425e4"
+      },
+      "ffmpeg-complete-corresponding-source": {
+        "path": "legal/reviews/release-1.0.5.md",
+        "sha256": "a7e102825946f6a8c12a80585fc4378cfd415c510e2b0ade22489f53fa8539e6"
+      },
+      "qt-lgpl-module-and-relinking-evidence": {
+        "path": "legal/reviews/qt-replacement-2026-10-06.md",
+        "sha256": "e028472ab65db1b0bcf9c373c362f5e4f2f40a454a956a91f5a0225aa66aeefa"
+      }
+    }
+  },
+  "blockers": []
+}
