@@ -13,7 +13,7 @@ Rectangle {
     color: tone === "raised" ? Theme.surfaceElevated
         : tone === "muted" ? Theme.surfaceMuted : Theme.surface
     border.width: 1
-    border.color: Theme.outline
+    border.color: Theme.outlineStrong
     radius: Theme.radius
     implicitHeight: contentColumn.implicitHeight + padding * 2
 
