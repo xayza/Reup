@@ -63,6 +63,12 @@ nếu chưa có chấp thuận bằng văn bản của Bên cấp phép:
   ngoài hoạt động sản xuất nội dung được cho phép tại Mục 3.
 - Xóa, che giấu hoặc sửa thông báo bản quyền; mạo nhận tác giả, chủ sở hữu,
   nhà phát hành hoặc quan hệ bảo trợ chính thức của ReupMain.
+- Dùng công cụ tự động hoặc trí tuệ nhân tạo để viết lại, dịch, đổi tên biến,
+  đổi cấu trúc, đổi giao diện hoặc đổi thương hiệu Phần được cấp phép nhằm
+  che giấu nguồn gốc, né tránh giấy phép này hoặc trình bày sản phẩm phái sinh
+  như tác phẩm gốc của mình. Việc dùng công cụ tự động hoặc trí tuệ nhân tạo
+  không tạo quyền sở hữu đối với Phần được cấp phép và không làm mất hiệu lực
+  các hạn chế tại Mục 4 và Mục 5.
 
 Việc sử dụng ReupMain để sản xuất video và nội dung theo Mục 3 không bị coi
 là phân phối hoặc thương mại hóa phần mềm.
@@ -175,6 +181,12 @@ consent:
   content production permitted under Section 3.
 - Removing, obscuring or altering copyright notices, or falsely claiming
   authorship, ownership, official publisher status or endorsement by ReupMain.
+- Using automated tools or artificial intelligence to rewrite, translate,
+  rename identifiers, restructure, reskin or rebrand the Covered Work in order
+  to conceal its origin, evade this license, or present a derivative as your
+  own original work. Use of automated tools or artificial intelligence creates
+  no ownership in the Covered Work and does not remove the restrictions in
+  Sections 4 and 5.
 
 Video and content production permitted under Section 3 does not constitute
 redistribution or commercialization of the software itself.
