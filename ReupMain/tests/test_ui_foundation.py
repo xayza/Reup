@@ -236,7 +236,7 @@ view.close()
         def _rgb(value):
             return tuple(int(value[index:index + 2], 16) for index in (1, 3, 5))
         for name, base, amount in re.findall(
-            r"readonly property color (\w+): _blend\(\"(#[0-9A-Fa-f]{6})\", wallpaperAccent, ([0-9.]+)\)", theme
+            r"readonly property color (\w+): _blend(?:Alpha)?\(\"(#[0-9A-Fa-f]{6})\", wallpaperAccent, ([0-9.]+)(?:, [0-9.]+)?\)", theme
         ):
             first, second = _rgb(base), _rgb(default_accent)
             colors[name] = "#" + "".join(

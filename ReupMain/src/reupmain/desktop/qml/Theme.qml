@@ -28,18 +28,26 @@ QtObject {
             1
         );
     }
-    readonly property color window: _blend("#14141C", wallpaperAccent, 0.34)
-    readonly property color surface: _blend("#1B1B25", wallpaperAccent, 0.30)
-    readonly property color surfaceElevated: _blend("#21212D", wallpaperAccent, 0.30)
-    readonly property color surfaceMuted: _blend("#282836", wallpaperAccent, 0.32)
-    readonly property color surfaceStrong: _blend("#313142", wallpaperAccent, 0.34)
-    readonly property color input: _blend("#17171F", wallpaperAccent, 0.26)
-    readonly property color sidebar: _blend("#17171F", wallpaperAccent, 0.30)
-    readonly property color sidebarHover: _blend("#22222F", wallpaperAccent, 0.30)
+    function _blendAlpha(first, second, amount, alpha) {
+        return Qt.rgba(
+            first.r + (second.r - first.r) * amount,
+            first.g + (second.g - first.g) * amount,
+            first.b + (second.b - first.b) * amount,
+            alpha
+        );
+    }
+    readonly property color window: _blendAlpha("#14141C", wallpaperAccent, 0.34, 0.45)
+    readonly property color surface: _blendAlpha("#1B1B25", wallpaperAccent, 0.30, 0.62)
+    readonly property color surfaceElevated: _blendAlpha("#21212D", wallpaperAccent, 0.30, 0.70)
+    readonly property color surfaceMuted: _blendAlpha("#282836", wallpaperAccent, 0.32, 0.66)
+    readonly property color surfaceStrong: _blendAlpha("#313142", wallpaperAccent, 0.34, 0.72)
+    readonly property color input: _blendAlpha("#17171F", wallpaperAccent, 0.26, 0.60)
+    readonly property color sidebar: _blendAlpha("#17171F", wallpaperAccent, 0.30, 0.55)
+    readonly property color sidebarHover: _blendAlpha("#22222F", wallpaperAccent, 0.30, 0.62)
     readonly property color sidebarSelected: _blend(surface, wallpaperAccent, 0.24)
-    readonly property color topBar: _blend("#17171F", wallpaperAccent, 0.30)
-    readonly property color windowCaptionHover: _blend("#282836", wallpaperAccent, 0.32)
-    readonly property color windowCaptionPressed: _blend("#313142", wallpaperAccent, 0.34)
+    readonly property color topBar: _blendAlpha("#17171F", wallpaperAccent, 0.30, 0.55)
+    readonly property color windowCaptionHover: _blendAlpha("#282836", wallpaperAccent, 0.32, 0.66)
+    readonly property color windowCaptionPressed: _blendAlpha("#313142", wallpaperAccent, 0.34, 0.72)
     readonly property color windowCloseHover: "#c42b1c"
     readonly property color windowClosePressed: "#a4262c"
     readonly property color outline: _blend("#3A3A48", wallpaperAccent, 0.38)

@@ -39,6 +39,23 @@ def _app_icon_path() -> Path | None:
     return None
 
 
+def _apply_windows_mica(window) -> None:
+    """Ask Windows 11 for the Mica backdrop so the wallpaper shows through."""
+    if sys.platform != "win32":
+        return
+    try:
+        import ctypes
+
+        hwnd = int(window.winId())
+        dwmapi = ctypes.windll.dwmapi
+        backdrop = ctypes.c_int(2)  # DWMSBT_MAINWINDOW (Mica)
+        dwmapi.DwmSetWindowAttribute(hwnd, 38, ctypes.byref(backdrop), ctypes.sizeof(backdrop))
+        dark = ctypes.c_int(1)  # DWMWA_USE_IMMERSIVE_DARK_MODE
+        dwmapi.DwmSetWindowAttribute(hwnd, 20, ctypes.byref(dark), ctypes.sizeof(dark))
+    except Exception:
+        logging.getLogger(__name__).debug("Mica backdrop unavailable", exc_info=True)
+
+
 def _set_windows_native_window_icon(window: object, icon_path: Path | None) -> tuple[int, ...]:
     """Set HWND icons explicitly so the Python launcher also has ReupMain's taskbar icon."""
     if sys.platform != "win32" or icon_path is None or icon_path.suffix.lower() != ".ico":
@@ -188,6 +205,7 @@ def main(*, smoke_test: bool = False) -> None:
         # Maximized windowed mode keeps the native title bar, taskbar and Snap Layout.
         window.showMaximized()
         app.processEvents()
+        _apply_windows_mica(window)
         native_icon_handles = _set_windows_native_window_icon(window, app_icon_path)
 
         last_non_minimized_state = window.windowState()

@@ -15,7 +15,7 @@ ApplicationWindow {
     visible: false
     flags: Qt.Window
     title: ""
-    color: Theme.window
+    color: "transparent"
     topPadding: 0
     leftPadding: 0
     rightPadding: 0
