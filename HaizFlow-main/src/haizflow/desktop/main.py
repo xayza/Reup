@@ -25,7 +25,7 @@ def _configure_windows_app_identity() -> None:
     try:
         import ctypes
 
-        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("MachHongHai.HaizFlow")
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("xayza.ReupMain")
     except (AttributeError, OSError):
         pass
 

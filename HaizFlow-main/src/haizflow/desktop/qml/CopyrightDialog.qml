@@ -33,7 +33,7 @@ AppDialog {
             spacing: Theme.space16
             Text {
                 Layout.fillWidth: true
-                text: qsTr("© 2026 Mạch Hồng Hải\nTác giả và chủ sở hữu ReupMain.")
+                text: qsTr("© 2026 ReupMain\nGiấy phép ReupMain Source-Available 1.0.")
                 font.family: Theme.fontFamily
                 font.pixelSize: TypeScale.body
                 color: Theme.text

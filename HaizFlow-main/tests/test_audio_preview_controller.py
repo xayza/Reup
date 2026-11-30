@@ -80,7 +80,7 @@ class AudioPreviewControllerTests(unittest.TestCase):
         self.assertEqual({path.stem for path in packaged_audio}, set(sample_languages))
         self.assertEqual(
             manifest["sentences"]["vi"],
-            "Ứng dụng được phát triển bởi Mạch Hồng Hải, một sinh viên Đại học Kinh tế "
+            "ReupMain giúp xử lý video ngay trên máy Windows. Nếu bạn thích ứng dụng này, hãy gửi tặng một sao cho repository GitHub của ReupMain. Cảm ơn bạn rất nhiều vì đã sử dụng ứng dụng, chúc bạn một ngày mới tốt lành."
             "Thành phố Hồ Chí Minh, nếu bạn thích ứng dụng này, hãy vào phần liên hệ và gửi "
             "tặng một sao cho repository Github ứng dụng này. Cảm ơn bạn rất nhiều vì đã sử "
             "dụng ứng dụng của tôi, chúc bạn một ngày mới tốt lành.",

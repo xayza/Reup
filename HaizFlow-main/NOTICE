@@ -1,6 +1,5 @@
 ReupMain
 Bản quyền (c) 2026 Mạch Hồng Hải.
-ReupMain do Mạch Hồng Hải phát triển.
 Phần mã thuộc sở hữu: LicenseRef-ReupMain-Source-Available-1.0; xem LICENSE.
 Không được phân phối lại, đóng gói lại, bán, cho thuê hoặc mạo nhận phần mềm
 khi chưa được chủ sở hữu chấp thuận bằng văn bản, trừ các quyền độc lập
@@ -8,7 +7,6 @@ và ngoại lệ bắt buộc được quy định trong LICENSE.
 Thành phần bên thứ ba giữ giấy phép riêng: THIRD_PARTY_NOTICES.md và licenses/.
 
 Copyright (c) 2026 Mach Hong Hai.
-ReupMain is developed by Mach Hong Hai.
 Owned ReupMain work: LicenseRef-ReupMain-Source-Available-1.0; see LICENSE.
 Redistribution, repackaging, sale, rental and false attribution of the software
 require the owner's written consent, subject to independent permissions and

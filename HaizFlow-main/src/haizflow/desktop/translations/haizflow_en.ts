@@ -1573,10 +1573,10 @@
     </message>
     <message>
         <location line="+22"/>
-        <source>© 2026 Mạch Hồng Hải
-Tác giả và chủ sở hữu ReupMain.</source>
-        <translation>© 2026 Mach Hong Hai
-Author and owner of ReupMain.</translation>
+        <source>© 2026 ReupMain
+Giấy phép ReupMain Source-Available 1.0.</source>
+        <translation>© 2026 ReupMain
+ReupMain Source-Available License 1.0.</translation>
     </message>
     <message>
         <location line="+10"/>
