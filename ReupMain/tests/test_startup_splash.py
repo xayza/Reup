@@ -46,9 +46,10 @@ def test_startup_artwork_is_localized_without_baked_text_and_packaged_by_launche
     svg = (root / "src/reupmain/desktop/assets/branding/startup-background.svg").read_text(encoding="utf-8")
     assert "<text" not in svg
     assert "1.0.0" not in svg
-    bitmap = root / "src/reupmain/desktop/assets/branding/startup-splash.bmp"
-    assert bitmap.read_bytes()[:2] == b"BM"
+    generator = (root / "scripts/generate-startup-artwork.py").read_text(encoding="utf-8")
+    assert "startup-splash.bmp" in generator
     bootstrap = (root / "scripts/build-bootstrap.ps1").read_text(encoding="utf-8")
+    assert "generate-startup-artwork.py" in bootstrap
     assert "startup-splash.bmp" in bootstrap
     source = (root / "src/reupmain/startup_splash.py").read_text(encoding="utf-8")
     assert "Segoe UI Variable" in source

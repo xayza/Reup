@@ -45,6 +45,8 @@ try {
   $VersionResource = Join-Path $Work "bootstrap-version.txt"
   & $Python (Join-Path $PSScriptRoot "generate-version-resource.py") --output $VersionResource
   if ($LASTEXITCODE -ne 0) { throw "Bootstrap version resource generation failed." }
+  & $Python (Join-Path $PSScriptRoot "generate-startup-artwork.py")
+  if ($LASTEXITCODE -ne 0) { throw "Startup artwork generation failed." }
   foreach ($Entry in @(@("ReupMain", "reupmain-launcher.py"), @("ReupMainUpdater", "reupmain-updater.py"))) {
     & $Python -m PyInstaller --noconfirm --clean --windowed --onedir `
       --name $Entry[0] --distpath $OutputDirectory --workpath (Join-Path $Work $Entry[0]) `
