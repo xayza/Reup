@@ -24,7 +24,7 @@
     {
       "path": "src/haizflow/desktop/assets/branding",
       "owner": "Redistribution rights attested by the project owner; not independently verified",
-      "license": "Owner-authorized redistribution in HaizFlow",
+      "license": "Owner-authorized redistribution in ReupMain",
       "permission_evidence": "legal/reviews/owner-assets-and-omnivoice-2026-10-04.md"
     },
     {
@@ -54,5 +54,5 @@
     "docs",
     "tests"
   ],
-  "scope_basis": "Owner states HaizFlow has a sole developer. Separately licensed and unverified material below remains excluded; no third-party rights assigned."
+  "scope_basis": "Owner states ReupMain has a sole developer. Separately licensed and unverified material below remains excluded; no third-party rights assigned."
 }

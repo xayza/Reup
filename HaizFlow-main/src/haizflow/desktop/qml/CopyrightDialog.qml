@@ -9,7 +9,7 @@ AppDialog {
     id: root
     objectName: "copyrightDialog"
     title: qsTr("Bản quyền")
-    subtitle: "HaizFlow"
+    subtitle: "ReupMain"
     preferredWidth: 650
     preferredHeight: Math.ceil(content.implicitHeight + headerHeight + footerHeight + Theme.space20 * 2 + 4)
     maximumWidth: 680
@@ -33,7 +33,7 @@ AppDialog {
             spacing: Theme.space16
             Text {
                 Layout.fillWidth: true
-                text: qsTr("© 2026 Mạch Hồng Hải\nTác giả và chủ sở hữu HaizFlow.")
+                text: qsTr("© 2026 Mạch Hồng Hải\nTác giả và chủ sở hữu ReupMain.")
                 font.family: Theme.fontFamily
                 font.pixelSize: TypeScale.body
                 color: Theme.text
@@ -43,7 +43,7 @@ AppDialog {
             }
             Text {
                 Layout.fillWidth: true
-                text: qsTr("HaizFlow được sử dụng miễn phí. Mã nguồn được cung cấp để nghiên cứu và chỉnh sửa cá nhân hoặc nội bộ. Không được phân phối lại, đóng gói lại, bán, cho thuê hoặc mạo nhận phần mềm khi chưa có chấp thuận bằng văn bản của chủ sở hữu. Phạm vi quyền và ngoại lệ được quy định trong giấy phép.")
+                text: qsTr("ReupMain được sử dụng miễn phí. Mã nguồn được cung cấp để nghiên cứu và chỉnh sửa cá nhân hoặc nội bộ. Không được phân phối lại, đóng gói lại, bán, cho thuê hoặc mạo nhận phần mềm khi chưa có chấp thuận bằng văn bản của chủ sở hữu. Phạm vi quyền và ngoại lệ được quy định trong giấy phép.")
                 font.family: Theme.fontFamily
                 font.pixelSize: TypeScale.control
                 color: Theme.textMuted
@@ -53,8 +53,8 @@ AppDialog {
             }
             AboutLinkRow {
                 label: qsTr("Giấy phép")
-                value: "HaizFlow Source-Available 1.0"
-                destination: "https://github.com/MachHongHai/HaizFlow/blob/main/LICENSE"
+                value: "ReupMain Source-Available 1.0"
+                destination: "https://github.com/xayza/Reup/blob/main/HaizFlow-main/LICENSE"
                 copyValue: destination
             }
             Rectangle {
@@ -75,7 +75,7 @@ AppDialog {
             AboutLinkRow {
                 label: qsTr("Thành phần")
                 value: qsTr("Giấy phép và thông báo")
-                destination: "https://github.com/MachHongHai/HaizFlow/blob/main/THIRD_PARTY_NOTICES.md"
+                destination: "https://github.com/xayza/Reup/blob/main/HaizFlow-main/THIRD_PARTY_NOTICES.md"
                 copyValue: destination
             }
         }

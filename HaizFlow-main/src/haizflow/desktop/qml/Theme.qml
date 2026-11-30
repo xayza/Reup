@@ -6,8 +6,28 @@ QtObject {
 
     readonly property string fontFamily: "Segoe UI Variable"
 
-    // Warm Graphite Studio. Neutral surfaces carry hierarchy; copper is
-    // reserved for direct interaction, focus and progress.
+    // Graphite Studio. Neutral surfaces carry hierarchy; the interactive
+    // accent follows the Windows wallpaper color.
+    property color wallpaperAccent: "#C4915E"
+
+    function _linearChannel(value) {
+        return value <= 0.03928 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
+    }
+
+    function _luminance(colorValue) {
+        return 0.2126 * _linearChannel(colorValue.r)
+            + 0.7152 * _linearChannel(colorValue.g)
+            + 0.0722 * _linearChannel(colorValue.b);
+    }
+
+    function _blend(first, second, amount) {
+        return Qt.rgba(
+            first.r + (second.r - first.r) * amount,
+            first.g + (second.g - first.g) * amount,
+            first.b + (second.b - first.b) * amount,
+            1
+        );
+    }
     readonly property color window: "#11100F"
     readonly property color surface: "#1B1A18"
     readonly property color surfaceElevated: "#211F1C"
@@ -16,7 +36,7 @@ QtObject {
     readonly property color input: "#171614"
     readonly property color sidebar: "#161513"
     readonly property color sidebarHover: "#211F1C"
-    readonly property color sidebarSelected: "#302820"
+    readonly property color sidebarSelected: _blend(surface, wallpaperAccent, 0.24)
     readonly property color topBar: "#161513"
     readonly property color windowCaptionHover: "#292620"
     readonly property color windowCaptionPressed: "#332F2A"
@@ -30,22 +50,22 @@ QtObject {
     readonly property color textMuted: "#B8B1A6"
     readonly property color textSubtle: "#91897D"
     readonly property color textDisabled: "#797268"
-    readonly property color textOnAccent: "#17120D"
+    readonly property color textOnAccent: _luminance(wallpaperAccent) > 0.22 ? "#17120D" : "#FFFFFF"
     readonly property color textOnDark: "#F2EFE9"
     readonly property color textOnDarkMuted: "#B8B1A6"
 
-    readonly property color interactive: "#C4915E"
-    readonly property color interactiveHover: "#D4A16B"
-    readonly property color interactivePressed: "#A9784A"
-    readonly property color interactiveMuted: "#33271D"
-    readonly property color interactiveOutline: "#7B5B3C"
-    readonly property color focus: "#E2B47F"
-    // Neutral keyboard focus for controls; copper still marks selected content.
+    readonly property color interactive: wallpaperAccent
+    readonly property color interactiveHover: Qt.lighter(wallpaperAccent, 1.12)
+    readonly property color interactivePressed: Qt.darker(wallpaperAccent, 1.18)
+    readonly property color interactiveMuted: _blend(surface, wallpaperAccent, 0.20)
+    readonly property color interactiveOutline: Qt.darker(wallpaperAccent, 1.35)
+    readonly property color focus: Qt.lighter(wallpaperAccent, 1.28)
+    // Neutral keyboard focus for controls; the wallpaper accent marks selected content.
     readonly property color controlFocus: "#B8B1A6"
 
     readonly property color amber: "#C29A57"
     readonly property color amberMuted: "#3B3020"
-    readonly property color warmSurface: "#211F1C"
+    readonly property color warmSurface: _blend(surface, wallpaperAccent, 0.08)
     readonly property color danger: "#C96F68"
     readonly property color dangerMuted: "#3D2421"
     readonly property color success: "#76A58A"

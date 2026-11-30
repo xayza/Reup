@@ -1281,7 +1281,7 @@ ApplicationWindow {{
             view.deleteLater()
             self.app.processEvents()
 
-    def test_batch_workspace_uses_the_fixed_warm_graphite_accent(self):
+    def test_batch_workspace_uses_the_wallpaper_accent(self):
         batch_page = (QML_DIR / "BatchPage.qml").read_text(encoding="utf-8")
         theme = (QML_DIR / "Theme.qml").read_text(encoding="utf-8")
 
@@ -1291,7 +1291,8 @@ ApplicationWindow {{
         self.assertNotIn("Theme.blueSurface", batch_page)
         self.assertNotIn("Theme.violetSurface", batch_page)
         self.assertIn('qsTr("Hàng đợi xử lý")', batch_page)
-        self.assertIn('readonly property color interactive: "#C4915E"', theme)
+        self.assertIn('property color wallpaperAccent: "#C4915E"', theme)
+        self.assertIn("readonly property color interactive: wallpaperAccent", theme)
         self.assertNotIn('readonly property color violet:', theme)
         self.assertNotIn('readonly property color blueSurface:', theme)
         self.assertIn('readonly property color warmSurface:', theme)

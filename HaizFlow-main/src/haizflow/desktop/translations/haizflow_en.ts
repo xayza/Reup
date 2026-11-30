@@ -1574,14 +1574,14 @@
     <message>
         <location line="+22"/>
         <source>© 2026 Mạch Hồng Hải
-Tác giả và chủ sở hữu HaizFlow.</source>
+Tác giả và chủ sở hữu ReupMain.</source>
         <translation>© 2026 Mach Hong Hai
-Author and owner of HaizFlow.</translation>
+Author and owner of ReupMain.</translation>
     </message>
     <message>
         <location line="+10"/>
-        <source>HaizFlow được sử dụng miễn phí. Mã nguồn được cung cấp để nghiên cứu và chỉnh sửa cá nhân hoặc nội bộ. Không được phân phối lại, đóng gói lại, bán, cho thuê hoặc mạo nhận phần mềm khi chưa có chấp thuận bằng văn bản của chủ sở hữu. Phạm vi quyền và ngoại lệ được quy định trong giấy phép.</source>
-        <translation>HaizFlow is free to use. Source code is provided for study and personal or internal modification. Redistribution, repackaging, sale, rental and false attribution require the owner&apos;s written consent. Rights and exceptions are specified in the license.</translation>
+        <source>ReupMain được sử dụng miễn phí. Mã nguồn được cung cấp để nghiên cứu và chỉnh sửa cá nhân hoặc nội bộ. Không được phân phối lại, đóng gói lại, bán, cho thuê hoặc mạo nhận phần mềm khi chưa có chấp thuận bằng văn bản của chủ sở hữu. Phạm vi quyền và ngoại lệ được quy định trong giấy phép.</source>
+        <translation>ReupMain is free to use. Source code is provided for study and personal or internal modification. Redistribution, repackaging, sale, rental and false attribution require the owner&apos;s written consent. Rights and exceptions are specified in the license.</translation>
     </message>
     <message>
         <location line="+9"/>

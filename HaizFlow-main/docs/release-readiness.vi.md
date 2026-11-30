@@ -1,6 +1,6 @@
 # Tiêu chuẩn sẵn sàng phát hành
 
-Giấy phép mã thuộc sở hữu hiện hành là HaizFlow Source-Available 1.0, được chủ
+Giấy phép mã thuộc sở hữu hiện hành là ReupMain Source-Available 1.0, được chủ
 sở hữu duyệt ngày 01/10/2026. Điều khoản ứng dụng/CLA/branding còn dự thảo. [Rà soát giấy phép](licensing-review.md)
 ghi hồ sơ kỹ thuật về phạm vi quyền sở hữu, OmniVoice phi thương
 mại và mẫu giọng, source tương ứng FFmpeg, nghĩa vụ LGPL của Qt. Chạy

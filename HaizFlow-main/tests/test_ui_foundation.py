@@ -229,21 +229,26 @@ view.close()
             )
             self.assertEqual(result.returncode, 0, f"DPI {scale}: {result.stdout}{result.stderr}")
 
-    def test_warm_graphite_text_and_focus_contrast(self):
+    def test_graphite_text_and_wallpaper_accent_contrast(self):
         theme = (QML_DIR / "Theme.qml").read_text(encoding="utf-8")
         colors = dict(re.findall(r"readonly property color (\w+): \"(#[0-9A-Fa-f]{6})\"", theme))
         for foreground, background, minimum in (
             ("text", "window", 4.5),
             ("text", "surface", 4.5),
             ("textMuted", "surface", 4.5),
-            ("textOnAccent", "interactive", 4.5),
-            ("focus", "window", 3.0),
         ):
             self.assertGreaterEqual(
                 self._contrast_ratio(colors[foreground], colors[background]),
                 minimum,
                 f"{foreground} on {background}",
             )
+        accent = re.search(r"property color wallpaperAccent: \"(#[0-9A-Fa-f]{6})\"", theme)
+        self.assertIsNotNone(accent)
+        self.assertIn("readonly property color interactive: wallpaperAccent", theme)
+        self.assertIn("readonly property color focus: Qt.lighter(wallpaperAccent", theme)
+        self.assertIn("_luminance(wallpaperAccent)", theme)
+        self.assertGreaterEqual(self._contrast_ratio("#17120D", accent.group(1)), 4.5)
+        self.assertGreaterEqual(self._contrast_ratio(accent.group(1), colors["window"]), 3.0)
 
     def test_project_browser_filters_and_sorts_without_copying_rows(self):
         source = ProjectListModel()

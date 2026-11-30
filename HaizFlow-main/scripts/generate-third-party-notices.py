@@ -237,8 +237,8 @@ def generate(
     else:
         lines.extend(
             [
-                "| HaizFlow inference engine launcher | Bundled | HaizFlow Source-Available 1.0 | "
-                "https://github.com/MachHongHai/HaizFlow |",
+                "| ReupMain inference engine launcher | Bundled | ReupMain Source-Available 1.0 | "
+                "https://github.com/xayza/Reup |",
                 "",
                 "Model checkpoints are distributed as separate checksum-pinned packs and are not "
                 "included in this engine archive.",

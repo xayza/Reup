@@ -1,6 +1,6 @@
 # Release readiness
 
-Current owned-source license is HaizFlow Source-Available 1.0, approved by the
+Current owned-source license is ReupMain Source-Available 1.0, approved by the
 owner on 2026-10-01; application/CLA/brand terms remain drafts. [Licensing review](licensing-review.md) records
 scoped technical evidence for rights scope, OmniVoice NonCommercial
 models/samples, FFmpeg source closure and Qt LGPL obligations. Run

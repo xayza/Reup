@@ -79,5 +79,5 @@ string alone.
 
 - [Qt's LGPL obligations](https://www.qt.io/development/open-source-lgpl-obligations)
 - [FFmpeg's legal information](https://ffmpeg.org/legal.html)
-- [HaizFlow license and independent-rights exceptions](../LICENSE)
+- [ReupMain license and independent-rights exceptions](../LICENSE)
 - [Third-party inventory](../THIRD_PARTY_NOTICES.md)

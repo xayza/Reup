@@ -269,9 +269,17 @@ ApplicationWindow {
     }
 
     Component.onCompleted: {
+        Theme.wallpaperAccent = WallpaperTheme.accentColor;
         I18n.language = AppController.settingsLanguage;
         AppController.enableInAppAlerts();
         syncEditHistoryScope();
+    }
+
+    Connections {
+        target: WallpaperTheme
+        function onAccentChanged() {
+            Theme.wallpaperAccent = WallpaperTheme.accentColor;
+        }
     }
 
     Binding {

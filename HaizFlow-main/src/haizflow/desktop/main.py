@@ -14,6 +14,7 @@ from haizflow.desktop.input_method_commit_filter import InputMethodCommitFilter
 from haizflow.desktop.qml_controller import HaizFlowController
 from haizflow.desktop.single_instance import SingleInstanceCoordinator
 from haizflow.desktop.translations import install_ui_translator
+from haizflow.desktop.wallpaper_theme import WallpaperTheme  # noqa: F401  # registers the QML singleton
 from haizflow.services import desktop_settings
 
 
