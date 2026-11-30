@@ -87,9 +87,9 @@ QtObject {
     readonly property color captionOverlay: "#DC11100F"
     readonly property color captionText: "#FFFFFF"
 
-    readonly property int radius: 6
-    readonly property int radiusSmall: 4
-    readonly property int radiusTiny: 4
+    readonly property int radius: 12
+    readonly property int radiusSmall: 8
+    readonly property int radiusTiny: 6
 
     readonly property int space4: 4
     readonly property int space8: 8
@@ -98,7 +98,7 @@ QtObject {
     readonly property int space20: 20
     readonly property int space24: 24
     readonly property int space32: 32
-    readonly property int gap: space16
+    readonly property int gap: space20
 
     readonly property int label: TypeScale.metadata
     readonly property int caption: TypeScale.label

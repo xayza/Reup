@@ -36,6 +36,8 @@ Control {
         objectName: "projectCardBackground"
         radius: Theme.radius
         color: hoverHandler.hovered ? Theme.surfaceMuted : Theme.surface
+        scale: hoverHandler.hovered ? 1.01 : 1
+        Behavior on scale { NumberAnimation { duration: Theme.motionFast; easing.type: Easing.OutCubic } }
         border.width: root.visualFocus ? 2 : 1
         border.color: root.visualFocus ? Theme.controlFocus : hoverHandler.hovered ? Theme.interactiveOutline : Theme.outline
     }
