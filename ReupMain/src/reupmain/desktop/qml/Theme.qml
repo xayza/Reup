@@ -6,8 +6,8 @@ QtObject {
 
     readonly property string fontFamily: "Segoe UI Variable"
 
-    // Surfaces and the interactive accent both follow the Windows
-    // wallpaper color, tinted dark like the Windows Settings theme.
+    // Graphite Studio. Neutral surfaces carry hierarchy; the interactive
+    // accent follows the Windows wallpaper color.
     property color wallpaperAccent: "#C4915E"
 
     function _linearChannel(value) {
@@ -28,23 +28,23 @@ QtObject {
             1
         );
     }
-    readonly property color window: _blend("#101018", wallpaperAccent, 0.30)
-    readonly property color surface: _blend("#23232F", wallpaperAccent, 0.34)
-    readonly property color surfaceElevated: _blend("#2B2B3A", wallpaperAccent, 0.34)
-    readonly property color surfaceMuted: _blend("#333345", wallpaperAccent, 0.36)
-    readonly property color surfaceStrong: _blend("#3E3E54", wallpaperAccent, 0.38)
-    readonly property color input: _blend("#1E1E2A", wallpaperAccent, 0.30)
-    readonly property color sidebar: _blend("#1B1B28", wallpaperAccent, 0.34)
-    readonly property color sidebarHover: _blend("#22222F", wallpaperAccent, 0.30)
+    readonly property color window: "#11100F"
+    readonly property color surface: "#1B1A18"
+    readonly property color surfaceElevated: "#211F1C"
+    readonly property color surfaceMuted: "#292620"
+    readonly property color surfaceStrong: "#302C27"
+    readonly property color input: "#171614"
+    readonly property color sidebar: "#161513"
+    readonly property color sidebarHover: "#211F1C"
     readonly property color sidebarSelected: _blend(surface, wallpaperAccent, 0.24)
-    readonly property color topBar: _blend("#1B1B28", wallpaperAccent, 0.34)
-    readonly property color windowCaptionHover: _blend("#282836", wallpaperAccent, 0.32)
-    readonly property color windowCaptionPressed: _blend("#313142", wallpaperAccent, 0.34)
+    readonly property color topBar: "#161513"
+    readonly property color windowCaptionHover: "#292620"
+    readonly property color windowCaptionPressed: "#332F2A"
     readonly property color windowCloseHover: "#c42b1c"
     readonly property color windowClosePressed: "#a4262c"
-    readonly property color outline: _blend("#55556B", wallpaperAccent, 0.45)
-    readonly property color outlineStrong: _blend("#6E6E88", wallpaperAccent, 0.48)
-    readonly property color divider: _blend("#3A3A4E", wallpaperAccent, 0.36)
+    readonly property color outline: "#48423A"
+    readonly property color outlineStrong: "#665F55"
+    readonly property color divider: "#332F2A"
 
     readonly property color text: "#F2EFE9"
     readonly property color textMuted: "#B8B1A6"
@@ -79,9 +79,9 @@ QtObject {
     readonly property color captionOverlay: "#DC11100F"
     readonly property color captionText: "#FFFFFF"
 
-    readonly property int radius: 12
-    readonly property int radiusSmall: 8
-    readonly property int radiusTiny: 6
+    readonly property int radius: 6
+    readonly property int radiusSmall: 4
+    readonly property int radiusTiny: 4
 
     readonly property int space4: 4
     readonly property int space8: 8
@@ -90,7 +90,7 @@ QtObject {
     readonly property int space20: 20
     readonly property int space24: 24
     readonly property int space32: 32
-    readonly property int gap: space20
+    readonly property int gap: space16
 
     readonly property int label: TypeScale.metadata
     readonly property int caption: TypeScale.label

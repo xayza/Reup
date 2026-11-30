@@ -80,12 +80,12 @@ Rectangle {
                 objectName: "workspaceNav_" + modelData.key
                 required property var modelData
                 Layout.fillWidth: true
-                Layout.preferredHeight: 44
+                Layout.preferredHeight: 40
                 focusPolicy: Qt.TabFocus
                 padding: 0
                 background: Rectangle {
                     objectName: "workspaceNavigationBackground"
-                    radius: Theme.radius
+                    radius: Theme.radiusSmall
                     color: root.currentSection === navItem.modelData.key ? Theme.sidebarSelected
                         : navHover.hovered ? Theme.sidebarHover : "transparent"
                     border.width: navItem.visualFocus ? 2 : 0

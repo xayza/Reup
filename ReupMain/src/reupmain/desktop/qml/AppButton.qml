@@ -57,18 +57,10 @@ Button {
         }
     }
 
-    Gradient {
-        id: primaryGradient
-        orientation: Gradient.Horizontal
-        GradientStop { position: 0; color: Theme.interactive }
-        GradientStop { position: 1; color: Theme.focus }
-    }
-
     background: Rectangle {
         id: buttonBackground
         radius: Theme.radiusSmall
         color: !root.enabled ? Theme.surfaceMuted : root.tone === "primary" ? (root.down ? Theme.interactivePressed : root.hovered ? Theme.interactiveHover : Theme.interactive) : root.tone === "ghost" ? (root.down ? Theme.surfaceStrong : root.hovered ? Theme.surfaceMuted : "transparent") : root.tone === "danger" ? (root.down || root.hovered ? Theme.dangerMuted : "transparent") : root.down ? Theme.surfaceStrong : root.hovered ? Theme.surfaceMuted : Theme.surfaceElevated
-        gradient: root.tone === "primary" && root.enabled ? primaryGradient : null
         border.width: root.visualFocus ? 2 : root.tone === "primary" ? 0 : 1
         border.color: root.visualFocus ? Theme.controlFocus : root.tone === "danger" ? Theme.danger : Theme.outline
     }
